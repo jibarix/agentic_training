@@ -87,7 +87,7 @@
 \title{\textbf{Agentic System Design Process}\\[4pt]
 \large Nine phases from problem to production, assembled from the course materials and practitioner guides}
 \author{J. A. Arroyo}
-\date{Version 1.14 --- 25 November 2026 (Google Workspace permission checks and quotas for tool calls)}
+\date{Version 1.15 --- 28 November 2026 (model refusals as an outcome of their own)}
 
 \begin{document}
 \maketitle
@@ -413,6 +413,7 @@ Specify everything the model can touch and see, so that its actions are constrai
 \textbf{State and context}
 \begin{itemize}
 \item Define the state the system carries between steps, how it changes, and what happens on each error path \cite[steps~3--4]{langgraph}.
+\item Track a classifier refusal as a separate outcome of a step. The Claude API returns it with HTTP status 200 and \texttt{stop\_reason} \texttt{refusal}; when a stream ends that way, discard the partial output \cite[``What a refusal looks like'', ``Streaming'']{anthrefusal}. Fallback to another model is opt-in \cite[``Making the request'']{anthrefusal}, and a request's fallback setting does not carry over to model calls made by subagents or inside tools \cite[``Common pitfalls'']{anthrefusal}. In Claude Code, with the fallback setting on ``Ask each time'', a run that cannot show the prompt (non-interactive, or through the SDK) ends the turn with the refusal \cite[``Ask before switching'']{ccfallback}. Decide beforehand which fallback, if any, may take a refused step, how many retries a request gets, and who receives the work when no fallback is available or the fallback also refuses \inferred.
 \item Decide what context each step needs and keep it minimal and high-signal \cite{anthcontext}. Persistent memory is a design choice, not a required component.
 \item For a recurring agent, track progress per source with a stored bookmark rather than a fixed time window. If a source cannot be read, keep its bookmark and say so in the output; never report it as ``nothing new'' \cite[Sources]{anthauto}.
 \item Record a side effect as done only after the destination confirms it, and check for an existing result before retrying to reduce duplicate effects \cite[Destination]{anthauto}.
@@ -623,7 +624,7 @@ I am the sole author. I used AI tools in preparing this document and disclose th
 \emph{Codex} (OpenAI) made an independent pass over the same sources and reviewed the citations; its corrections were applied.
 Claude also drafted the appendix examples and their diagrams under my direction, and Codex reviewed them against the phases and the screening worksheet.
 For version~1.10, Claude read the provider documentation and papers and drafted the additions, and Codex independently re-checked the evidence for each claim; claims the evidence did not support as written were narrowed or dropped.
-For version~1.13, Gemini (Google, through Antigravity) critiqued the plan. Claude drafted the additions from Uber's post and Codex checked them against that post. For version~1.14, Claude drafted the Google Workspace additions. Codex checked the claims against Google's announcement, quota guide and Workspace AI Tools Addendum before inclusion.
+For version~1.13, Gemini (Google, through Antigravity) critiqued the plan. Claude drafted the additions from Uber's post and Codex checked them against that post. For version~1.14, Claude drafted the Google Workspace additions. Codex checked the claims against Google's announcement, quota guide and Workspace AI Tools Addendum before inclusion. For version~1.15, Codex read Anthropic's refusal and fallback pages and identified the relevant worksheet rows and design criteria; Claude drafted the addition, which Codex reviewed.
 Words taken from a source are in quotation marks with the source. Practices taken from a source are cited to it, with a page or section reference where one is available. Statements marked \inferred{} are my own synthesis.
 I set the questions, decided what to include and am responsible for the content.
 
@@ -1002,6 +1003,10 @@ Phase~9 & Watch for the loop chasing views at the expense of leads, and re-evalu
 % v1.14 additions
 \bibitem{gwsagents} C.~Thota and B.~Calder, ``Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud'', Google Cloud Blog (24~Nov 2026, checked 25~Nov 2026). \url{https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise}
 \bibitem{gwsquota} Google Workspace, ``Usage tiers and quotas for Google Workspace APIs and MCP servers'', developer documentation (updated 24~Nov 2026, checked 25~Nov 2026). \url{https://developers.google.com/workspace/guides/quota-usage-tiers}
+
+% v1.15 additions
+\bibitem{anthrefusal} Anthropic, ``Refusals and fallback'', Claude Platform docs (checked 28~Nov 2026). \url{https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback}
+\bibitem{ccfallback} Anthropic, ``Model configuration'', Claude Code docs (checked 28~Nov 2026). \url{https://code.claude.com/docs/en/model-config}
 
 \end{thebibliography}
 \end{document}
