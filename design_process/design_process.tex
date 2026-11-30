@@ -87,7 +87,7 @@
 \title{\textbf{Agentic System Design Process}\\[4pt]
 \large Nine phases from problem to production, assembled from the course materials and practitioner guides}
 \author{J. A. Arroyo}
-\date{Version 1.15 --- 28 November 2026 (model refusals as an outcome of their own)}
+\date{Version 1.16 --- 29 November 2026 (deferred tool loading in production coding agents)}
 
 \begin{document}
 \maketitle
@@ -407,7 +407,7 @@ Specify everything the model can touch and see, so that its actions are constrai
 \item Put constraints in the schema (enums, ranges, required fields), shape the outputs, return errors as data, treat the docstring as the contract, and put a brake on write tools (read-only hints, dry runs) \cite[Part~II]{cs146s2}.
 \item Design the interface to be hard to misuse (poka-yoke), for example requiring absolute paths \cite[Appendix~2]{bea}.
 \item Call a tool only when its benefit outweighs its latency, cost, failure modes and risk \cite[p.~5]{cmu2}.
-\item Uber's default MCP client included the descriptions of more than 100~tools in each call, consuming 50,000--70,000 tokens before the first user input. Moving deterministic operations into scripts that used its gateway let Uber omit those descriptions from the initial context \cite[``Code Mode: Use Code Over LLMs When You Can'']{uberskills}. Expose only the tools a step needs, rather than preloading the full catalogue \inferred.
+\item Uber's default MCP client included the descriptions of more than 100~tools in each call, consuming 50,000--70,000 tokens before the first user input. Moving deterministic operations into scripts that used its gateway let Uber omit those descriptions from the initial context \cite[``Code Mode: Use Code Over LLMs When You Can'']{uberskills}. Expose only the tools a step needs, rather than preloading the full catalogue \inferred. A source-code study found that Claude Code and Codex CLI kept marked tool definitions out of the initial prompt and let the model find them on demand through a search tool. When MCP and plugin schemas would together exceed 10\% of the context window, Hermes exposed three tools to search the catalogue, describe a tool and call it \cite[\S8.3]{harnesseng}. The study did not measure the runtime effect.
 \end{itemize}
 
 \textbf{State and context}
@@ -1007,6 +1007,8 @@ Phase~9 & Watch for the loop chasing views at the expense of leads, and re-evalu
 % v1.15 additions
 \bibitem{anthrefusal} Anthropic, ``Refusals and fallback'', Claude Platform docs (checked 28~Nov 2026). \url{https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback}
 \bibitem{ccfallback} Anthropic, ``Model configuration'', Claude Code docs (checked 28~Nov 2026). \url{https://code.claude.com/docs/en/model-config}
+% v1.16 addition
+\bibitem{harnesseng} P.~Barbaste, T.~Darrigol, G.~Vu and T.~Wiltberger, ``Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents. A Source-Code Study of Eleven Systems'', arXiv:2609.00006v1 (Jul 2026; read 29~Nov 2026). Its Claude Code analysis uses a publicly circulated source snapshot of March 2026. \url{https://arxiv.org/abs/2609.00006}
 
 \end{thebibliography}
 \end{document}
