@@ -588,36 +588,36 @@ def part_intro(D):
     nl, na = stats()
     D(r"\part{Orientation}", r"\chapter{How to Use This Guide}")
     D(r"""This guide compiles %d public university courses on LLM agents and agentic systems, plus %d supplementary resources, into one curriculum you can navigate.
-Every one of the %d catalogued lectures and %d assignments is classified with one shared set of topic tags, so the same subject can be followed across courses.""" % (len(C.COURSES), len(C.SUPPLEMENTS), nl, na))
+Every one of the %d catalogued lecture and topic entries and %d assignments is classified with one shared set of topic tags, so the same subject can be followed across courses.""" % (len(C.COURSES), len(C.SUPPLEMENTS), nl, na))
     D(r"""\begin{infobox}[title=One set of three documents]
 \begin{enumerate}
 \item \textbf{Learning to Build Agentic Systems} (this guide): the courses, lectures and assignments behind the practices. \emph{Use it to learn a topic.}
 \item \textbf{Agentic System Design Process} (\texttt{design\_process/design\_process.pdf}): nine phases from framing a problem to running it in production, each citing the courses indexed here. \emph{Use it to design a system.}
-\item \textbf{Screening Tasks for Agentic Automation} (\texttt{design\_process/task\_screening.pdf}): a one-page worksheet, filled in after Phase~1 of the design process, that feeds Phase~2 and sets up the comparison run in Phase~7. \emph{Use it to decide whether a task is worth it.}
+\item \textbf{Screening Tasks for Agentic Automation} (\texttt{task\_screening/task\_screening.pdf}): a one-page worksheet, filled in after Phase~1 of the design process, that feeds Phase~2 and sets up the comparison run in Phase~7. \emph{Use it to decide whether a task is worth it.}
 \end{enumerate}
 The modules map onto the design phases: \hyperlink{mod-ARCH}{\tg{ARCH}} for Phases 2--3, \hyperlink{mod-EVAL}{\tg{EVAL}} for Phases 4 and 7, \hyperlink{mod-TOOL}{\tg{TOOL}} and \hyperlink{mod-MEM}{\tg{MEM}} for Phase~5, \hyperlink{mod-SAFE}{\tg{SAFE}} for Phase~8 and \hyperlink{mod-DEPLOY}{\tg{DEPLOY}} for Phase~9.
 \end{infobox}""")
     D(r"""\begin{infobox}[title=Four ways in]
 \begin{itemize}
 \item \textbf{Follow a track} (\hyperlink{tracks}{Learning tracks}): a role-based path through the modules, or the \hyperlink{plan16}{16-week self-study plan}.
-\item \textbf{Study a topic} (Part~II, \hyperlink{mod-SETUP}{Modules 0--14}): each module gives learning objectives, a short conceptual primer, a \emph{curated} sequence of the best lectures across courses, an automatically generated map of \emph{every} relevant lecture, key readings and hands-on assignments.
-\item \textbf{Browse a course} (Part~III, \hyperlink{catalog}{Course catalogue}): each course card is followed by its full lecture table and assignment table with all public links.
-\item \textbf{Jump around} with the \hyperlink{navmatrix}{course $\times$ module matrix}. Every coloured tag box, lecture reference and assignment name is a hyperlink, and the page header always links back to Contents and the Matrix.
+\item \textbf{Study a topic} (Part~II, \hyperlink{mod-SETUP}{Modules 0--14}): each module gives learning objectives, a short conceptual primer and a \emph{curated} sequence of the best lectures across courses. Modules 1--14 add a map of lectures generated from topic tags, key readings and hands-on assignments.
+\item \textbf{Browse a course} (Part~III, \hyperlink{catalog}{Course catalogue}): each course card is followed by its full lecture table and assignment table with source links, some through the course homepage.
+\item \textbf{Jump around} with the \hyperlink{navmatrix}{course $\times$ module matrix}. In the module maps, lecture titles and tag boxes other than ORG are links, as are assignment names in the hands-on lists, and the page header links back to Contents and the Matrix.
 \end{itemize}
 \end{infobox}""")
     D(r"""\section{Conventions}
 \begin{itemize}
-\item Lecture references look like \textbf{CMU~2} (course code and session number in that course's own schedule) and link to the row in the catalogue, which has topics, readings and materials.
+\item Lecture references look like \textbf{CMU~2} (course code and catalogue number, usually the session number in that course's own schedule) and link to the row in the catalogue, which has topics, readings and materials.
 \item Material links are labelled by type: \texttt{[slides]}, \texttt{[video]}, \texttt{[PDF]}, \texttt{[PPTX]}, \texttt{[GitHub]}, \texttt{[arXiv:\ldots]}, \texttt{[notebook zip]}, or the site's domain.
-\item In module lecture maps, $\star$ marks the lectures chosen for the curated sequence.
-\item Guest talks stay in the catalogue but are left out of the module maps. Exam, presentation and project-work sessions, and course grading and deadlines, are left out of the guide altogether.
+\item In module lecture maps, $\star$ highlights lectures chosen for the curated sequence. The curated sequence is the full recommended list: a curated lecture can sit in another module's map (tool-use lectures that cover MCP are mapped under Module~4).
+\item Sessions whose titles begin with ``Guest'' stay in the catalogue but are left out of the module maps; other guest and introductory sessions appear under their topic tags. Exam, presentation and project-work sessions, and course grading and deadlines, are left out of the guide altogether.
 \item In hands-on lists, ``Starter code'' means the assignment has a public repository or download, ``Spec'' links to a written specification with no code, and ``Resources'' links to benchmarks or data sources the project builds on.
 \end{itemize}
 \section{A note on currency}
 The material spans Spring 2024 (TinyAgent) to courses still running in November 2026. Two things change fast. (1)~\textbf{MCP:} the 2026-07-28 revision made the protocol stateless (see \hyperref[sup-mcp]{the MCP supplement}), so earlier lectures teach the older handshake. (2)~\textbf{Model names and SDKs:} courses use whatever was current when they ran. Learn the concepts from the lectures and take API details from current documentation.
 \section{Caveats}
 \begin{itemize}
-\item The latest public-source recheck was November~24, 2026. Each course's research notes give its last check and coverage. The in-progress courses (CMU, Stanford '26, Stanford 329Z, Michigan, Northeastern, Harvard, Buffalo, JHU) will post more material after that.
+\item The latest public-source recheck was November~24, 2026. The course research notes describe coverage and, where recorded, the date of the last check. The in-progress courses (CMU, Stanford '26, Stanford 329Z, Michigan, Northeastern, Harvard, Buffalo, JHU) will post more material after that.
 \item Tags were assigned from session titles, listed topics and readings. They are a navigation aid, and some sessions could reasonably be tagged differently.
 \item Some slide decks could not be read (several Mannheim PDFs, a few UVA PPTX files, JHU lectures 7, 8, 10, 13 and 14), so their topics are inferred from the titles.
 \item Only some repositories state a licence (UW CS 839, TinyAgent and OpenClaw are MIT). Check each licence before redistributing course material; linking is always safe.
@@ -663,7 +663,7 @@ def part_glance(D):
 def part_matrix(D):
     mods = [m for m in C.MODULES if m["tags"]]
     D(r"\chapter{Course $\times$ Module Navigation Matrix}\hypertarget{navmatrix}{}")
-    D(r"""Each cell is the number of lectures from a course in a module. Click a number to open the module, or a course name to open its catalogue entry. Column headers are module numbers:
+    D(r"""Each cell is the number of lectures from a course in a module. Click a non-zero course count to open the module, or a course name to open its catalogue entry. Column headers are module numbers:
 """ + "; ".join(r"\hyperlink{mod-%s}{%d~%s}" % (m["key"], m["num"], m["title"].split(":")[0].split(",")[0]) for m in mods) + ".")
     cols = "l" + "c" * len(mods) + "r"
     D(r"{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{%s}" % cols)
@@ -677,7 +677,7 @@ def part_matrix(D):
             row.append(r"\hyperlink{mod-%s}{{\setlength{\fboxsep}{1.5pt}\colorbox{blue!%d}{\makebox[1.1em]{%d}}}}" % (m["key"], min(5 + 7 * n, 45), n) if n else r"\textcolor{black!25}{0}")
         D(r"\hyperlink{course-%s}{%s} & %s & %d\\" % (c["code"], esc(c["short"]), " & ".join(row), len(c["lectures"])))
     D(r"\midrule Total & " + " & ".join(str(t) for t in tot) + r" & \\ \bottomrule\end{longtable}}")
-    D(r"A lecture can appear in several modules. Guest talks and introductory sessions count toward \emph{All} but not toward any module.")
+    D(r"A lecture can appear in several modules. Sessions whose titles begin with ``Guest'', and sessions tagged only ORG, count toward \emph{All} but not toward any module.")
 
 
 def part_tracks(D):
@@ -847,13 +847,13 @@ def main():
 \vspace*{3cm}{\Huge\bfseries Learning to Build Agentic Systems\par}\vspace{0.6cm}
 {\Large An instructional compilation guide built from public university courses\par}\vspace{0.8cm}
 {\large J. A. Arroyo\par}\vspace{0.8cm}
-{\large %d courses $\cdot$ %d lectures $\cdot$ %d assignments $\cdot$ 15 modules $\cdot$ 3 learning tracks\par}\vspace{1.5cm}
+{\large %d courses $\cdot$ %d lecture and topic entries $\cdot$ %d assignments $\cdot$ 15 modules $\cdot$ 3 learning tracks\par}\vspace{1.5cm}
 \begin{minipage}{0.8\linewidth}\centering\small
 CMU 11-768 $\cdot$ Stanford CS146S (2025, 2026) $\cdot$ Northeastern Agentic AI $\cdot$ Harvard CS 2680 $\cdot$ Stanford CS 329Z $\cdot$ Michigan EECS 498 $\cdot$ Buffalo CSE 410/510 $\cdot$ UVA CS 6501 $\cdot$ UW--Madison CS 839 $\cdot$ JHU Machine Programming $\cdot$ CU Boulder CSCI 7000 $\cdot$ Mannheim IE 685/686 $\cdot$ UChicago AI Agents for Social Science\\[4pt]
 plus MCP, Anthropic Engineering, OpenClaw, Berkeley TinyAgent and Colab
 \end{minipage}\vfill
 {\small Latest course recheck: November 24, 2026.\\ All materials belong to their respective authors. This guide only links to them.\\[6pt]
-\emph{Use of AI tools.} I am the sole author. Claude (Anthropic, through Claude Code) searched for the courses, read their public pages and drafted the summaries and structure under my direction. The descriptions are summaries, each linked to its source; titles are the sources' own. I am responsible for the content.\par}
+\emph{Use of AI tools.} I am the sole author. Claude (Anthropic, through Claude Code) searched for the courses, read their public pages and drafted the summaries and structure under my direction. The descriptions are summaries, each linked to its source; titles are the sources' own, though some readings are listed under a shortened title or a model name (for example, InstructGPT). I am responsible for the content.\par}
 \end{titlepage}""" % ((len(C.COURSES),) + stats()))
     D(r"\hypertarget{toc}{}\tableofcontents")
     part_intro(D)

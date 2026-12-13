@@ -57,7 +57,7 @@
 \begin{abstract}
 \noindent This document gives a first screen for deciding, before building anything, whether a task is worth testing with a language model and, separately, whether to test an agent.
 The explanation is short: look for an expert who spends their time carrying results between tools that already work, where there is evidence to judge the result against; then ask whether a fixed procedure, with its branches and retries, can do the job.
-Each point is illustrated with systems from 22 selected papers and preprints, listed in the appendix: nine from one engineering and materials-science group and thirteen from other groups.
+Most points are illustrated with systems from 22 selected papers and preprints, listed in the appendix: nine from one engineering and materials-science group and thirteen from other groups.
 \textbf{The screen is my inference from recurring cases in those papers. None of them tests it as a predictive rule.}
 \inferred{} marks a statement the papers do not themselves make.
 \end{abstract}
@@ -106,7 +106,7 @@ The connecting step is worth testing with a language model when three things are
 That is the whole of the first question. Passing it justifies a trial, not a prediction of success, and it says nothing yet about agents.
 The second, separate question is: \textbf{can a fixed procedure, with its branches and retries, do the job?}
 If it can, the system is a fixed workflow, the model fills in the connecting step at set points, and that is what to test first.
-If important decisions are left unresolved, compare it with a version in which the model chooses the next action from the results and decides when to stop or escalate.
+If important decisions are left unresolved, compare it with a version in which the model chooses the next action from the results in a loop, with tools, limits and stopping rules, including when to stop or escalate.
 That component is an agent, and whether it earns its extra cost is something to test, not assume.
 
 \begin{example}{a rocket, and a software bug}
@@ -134,7 +134,7 @@ Before screening a task, say how the system would run. There are two cases \infe
 \end{itemize}
 
 This is an engineering distinction that I define here; I found no source that establishes it as a taxonomy.
-The closest is Lu et al.\p{25}, who contrast agents that need an explicit instruction with an agent that predicts a useful task from observed events. Their agent either proposes help or stays silent, and a proposed task runs only after it is accepted\p{25, \S\S3.1--3.5}.
+The closest is Lu et al.\p{25}, who contrast agents that need an explicit instruction with an agent that predicts a useful task from observed events. Their agent either proposes help or stays silent, and a proposed task runs only after a simulated user agent accepts it, in a simulated environment\p{25, \S\S3.1--3.5}.
 
 Four other questions are often folded into this one. They are separate, and each needs its own answer:
 \begin{itemize}
@@ -164,7 +164,7 @@ This follows Phase~2 of the design process, which chooses the simplest adequate 
 If an option meets the target, use it. If you do not know, run the smallest test that would tell you.
 
 \begin{example}{when simple search wins}
-\textbf{Pepti-Agent}\p{3} refines peptide sequences against predicted properties. On 24 matched starting sequences that were already feasible, a scripted exhaustive search over single substitutions scored higher than the paper's conservative agent every time, on a score defined by the predictors. Compute and edit depth were not matched, and the manuscript says it ``does not claim'' to outperform simpler search\p{3, pp.\,19,\,22,\,24}.
+\textbf{Pepti-Agent}\p{3} refines peptide sequences against predicted properties. On 24 matched starting sequences that were already feasible, a scripted exhaustive search over single substitutions scored higher than the paper's conservative agent every time, on a score defined by the predictors. Compute was not matched, and the manuscript says it ``does not claim'' to outperform simpler search\p{3, pp.\,19,\,22,\,24}.
 \end{example}
 
 Then check the three conditions.
@@ -225,7 +225,7 @@ Rare cases with large consequences can matter more than frequent minor ones.
 \end{example}
 
 \begin{example}{where simpler control remains a credible alternative}
-\textbf{Scaling Reproducibility}\p{12} calls its adaptive coordinator when a validation gate fails. Failure patterns that recur are written into deterministic rules or routing branches, through reviewed updates between versions of the pipeline\p{12, pp.\,7,\,9--10}. \textbf{Catalyst-Agent}\p{9} concedes that one of its showcase decisions ``could be interpreted as exhaustive search over a binary parameter''\p{9, p.\,23}. Its ablations still favor the agent's choices over random ones: 41\% success on the oxygen reduction reaction, against 25.0\% with random candidates, 23.3\% with random modifications and 13.3\% with both\p{9, pp.\,29--30}. They do not compare the agent with a strong fixed policy under a matched budget. \textbf{SubDGuide}'s refinement stage improves both the output-to-target and the target-to-output P95 distances in 6 of 20 cases and leaves 14 outputs unchanged. It keeps an earlier verified state unless a proposal passes verification and improves the comparison score, which prevents a worse result under that score, not under every measure of quality\p{19, pp.\,5,\,7}. \textbf{TDFlow} reports the simpler Agentless system at \$0.53 per issue and 61.0\% success, against its own \$1.51 and 88.8\%\p{8, pp.\,5,\,11}; the two systems are equipped differently, so this is not a measure of what choosing the next step is worth.
+\textbf{Scaling Reproducibility}\p{12} calls its adaptive coordinator when a validation gate fails. Failure patterns that recur are written into deterministic rules or routing branches, through reviewed updates between versions of the pipeline\p{12, pp.\,7,\,9--10}. \textbf{Catalyst-Agent}\p{9} concedes that one of its showcase decisions ``could be interpreted as exhaustive search over a binary parameter''\p{9, p.\,23}. Its ablations still favor the agent's choices over random ones: 41\% success on the oxygen reduction reaction, against 25.0\% with random candidates, 23.3\% with random modifications and 13.3\% with both\p{9, pp.\,29--30}. They do not compare the agent with a strong fixed policy under a matched budget. \textbf{SubDGuide}'s refinement stage improves both the output-to-target and the target-to-output P95 distances in 6 of 20 cases and leaves 14 outputs unchanged. It keeps an earlier verified state unless a proposal passes verification and improves the comparison score, which prevents a worse result under that score, not under every measure of quality\p{19, pp.\,5,\,7}. \textbf{TDFlow} reports the simpler Agentless system at \$0.53 per issue and 61.0\% success, against its own \$1.51 and 88.8\% on 278 attempted issues\p{8, pp.\,5,\,11}. Agentless was modified for the comparison: it was given the reproduction tests, and the human-written tests picked its final patch from up to 40 candidates. The two systems still have different tools, so this is not a measure of what choosing the next step is worth.
 \end{example}
 
 \textbf{B4. Settle it with a matched comparison.}
@@ -238,7 +238,7 @@ Only the comparison justifies choosing an agent, and it is the Phase~7 baseline 
 \item cases that were not used to design either arm.
 \end{itemize}
 The only difference between the arms is who selects the next step.
-None of the 22 papers runs this comparison cleanly (Section~\ref{sec:limits}), which is the main reason the second question cannot be answered from the literature alone.
+None of these 22 papers, a purposive selection, runs this comparison cleanly (Section~\ref{sec:limits}), which is the main reason they cannot answer the second question.
 
 \begin{gate}
 You have written the strongest fixed procedure you can, listed the observed decisions it leaves unresolved, and recorded what evidence would show whether those gaps justify an agent.
@@ -285,7 +285,7 @@ The worksheet's answers are also reused later in the design process, so they are
 \toprule
 Worksheet rows & Design-process phase that uses them & As \\
 \midrule
-S & Phase 2, scope; Phase 5, design tools, state and context & What starts a job, what notices that work is needed, and what state persists \\
+S & Phase 2, scope; Phase 5, design tools, state and context & What starts a job and what notices that work is needed \\
 0a, 0b & Phase 2, the alternatives before the ladder and its first two options & Evidence that a simpler option meets or misses the target, or the test needed to decide \\
 A1 & Phase 3, decompose and assign ownership & The step the model would own, and the steps that stay with code or a person \\
 A2 & Phase 5, design tools, state and context & The tool list, access limits and permitted actions \\
@@ -371,7 +371,7 @@ I set the questions, decided what to include and am responsible for the content.
 
 Table~\ref{tab:evidence} lists the systems used as examples.
 Each reports an applied system in which a language model works with domain tools on an expert's task; papers mainly about evaluation were set aside. This is a purposive selection, not a systematic review.
-The last column uses the four options from Phase~2 of the design process: \emph{code}; a \emph{single model call}; a \emph{fixed workflow}, where the path is set in advance, including programmed branches and retries; and an \emph{agent}, where the model chooses the next step from results and decides when it is done.
+The last column uses the four options from Phase~2 of the design process: \emph{code}; a \emph{single model call}; a \emph{fixed workflow}, where the path is set in advance, including programmed branches and retries; and an \emph{agent}, where the model chooses the next step in a loop, with tools, limits and stopping rules.
 These assignments are my reading of each paper's methods section, not the authors' label. Several systems fix the outer procedure and keep model-directed components inside it, so a cell describes the level it names and not the whole system.
 
 {\small
@@ -403,7 +403,7 @@ These assignments are my reading of each paper's methods section, not the author
 11 & Deploy-Master & Inferring a build environment from documentation & Container build and a minimal run command & Fixed outer pipeline; control inside its refinement step not specified enough to classify \\
 12 & Scaling Reproducibility & Running replication packages and matching coefficients & Published coefficients & Fixed outer workflow; an agent diagnoses and repairs on failure \\
 13 & HLER & Proposing feasible questions and analyses for a dataset & Two researchers on question feasibility, at evaluation; a model reviewer on drafts; a person approves the final output & Fixed stage sequence with human gates; a model reviewer can request further analysis and another revision round \\
-14 & Causal inference workflow & Turning a causal plan into estimators and diagnostics & Known effects in synthetic benchmarks; diagnostics & Fixed notebook workflow; model-directed control inside it not established \\
+14 & Causal inference workflow & Turning a causal plan into estimators and diagnostics & Known effects in synthetic benchmarks; diagnostics & Fixed notebook workflow; model-directed control inside it not established; real analyses rely on process audits and human review \\
 15 & Schwartz, Andrews \& Shapiro & Reproducing, speeding up and extending published calculations & Published values, reruns, numerical references; adversarial model judgments for extensions & Fixed outer workflow \\
 16 & FinNextAssist & Gathering and reconciling financial evidence & Reference answers; rubric and model-judge grading & Fixed stages with an agent reasoning loop inside \\
 17 & CAi Copilot & Choosing molecular generation, filtering and evaluation steps & Rule checks; predicted properties; a blinded model judge & Agent \\
