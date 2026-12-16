@@ -853,7 +853,7 @@ CMU 11-768 $\cdot$ Stanford CS146S (2025, 2026) $\cdot$ Northeastern Agentic AI 
 plus MCP, Anthropic Engineering, OpenClaw, Berkeley TinyAgent and Colab
 \end{minipage}\vfill
 {\small Latest course recheck: November 24, 2026.\\ All materials belong to their respective authors. This guide only links to them.\\[6pt]
-\emph{Use of AI tools.} I am the sole author. Claude (Anthropic, through Claude Code) searched for the courses, read their public pages and drafted the summaries and structure under my direction. The descriptions are summaries, each linked to its source; titles are the sources' own, though some readings are listed under a shortened title or a model name (for example, InstructGPT). I am responsible for the content.\par}
+\emph{Use of AI tools.} I am the sole author. Claude (Anthropic, through Claude Code) searched for the courses, read their public pages and drafted the summaries and structure under my direction. The descriptions are summaries, each linked to its source; titles are the sources' own, though some readings are listed under a shortened title or a model name (for example, InstructGPT). For the Module~5 addition on extraction errors, Codex (OpenAI) searched for the evidence and reviewed the draft, and Claude checked the figures against the papers and drafted the text. For the security additions to Modules 4, 5 and 12, Codex searched for the evidence, Claude checked each figure against its source and drafted the text, and a second model reviewed the draft. I am responsible for the content.\par}
 \end{titlepage}""" % ((len(C.COURSES),) + stats()))
     D(r"\hypertarget{toc}{}\tableofcontents")
     part_intro(D)
