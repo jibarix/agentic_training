@@ -1,4 +1,4 @@
-# CS146S — The Modern Software Developer (Stanford University, Fall 2025; Fall 2026 offering in progress)
+# CS146S — The Modern Software Developer (Stanford University, Fall 2025; Fall 2026 offering: course calendar ended)
 
 - **URLs:** https://themodernsoftware.dev/ (current, Fall 2026) · https://themodernsoftware.dev/fall2025 (archived Fall 2025 page) · assignments repo https://github.com/mihail911/modern-software-dev-assignments (branch `master` = Fall 2026, branch `fall2025` = Fall 2025) · Korean translation https://kr.themodernsoftware.dev/
 - **Instructor:** Mihail Eric. TAs: Fall 2025 Febie Lin, Brent Ju; Fall 2026 Isaac Kan (head TA), Vijay Daita and Patrick Hua (team grid, 2026-11-11; the GitHub handle `vdaita` is a grading collaborator).
@@ -52,7 +52,7 @@ All schedule rows are from the **Fall 2025** offering. The official syllabus tab
 | Week 7 — Exploring AI Code Review Using Graphite ("Code Review Reps") | Implement 4 tasks with one-shot agent prompts, open PRs, and compare manual review with Graphite Diamond AI review | AI code review, PR hygiene | https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week7 | CODE, EVAL |
 | Week 8 — Multi-Stack AI-Accelerated Web App Build | Build the same CRUD app in 3 stacks, at least one with bolt.new and one with a non-JS language | AI app generation, stack comparison | https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week8 | CODE, APP |
 
-### Fall 2026 (branch `master`, weeks 1-6 published so far)
+### Fall 2026 (branch `master`, weeks 1-6 published; no later weeks found on 2026-12-17)
 
 | Name | What you build | Skills | Starter code URL | Tags |
 |---|---|---|---|---|
@@ -87,3 +87,4 @@ All schedule rows are from the **Fall 2025** offering. The official syllabus tab
 - The Unit42 reading link on the source page is wrapped in a Google redirect; I extracted the underlying URL.
 - The Fall 2026 office-hours listing includes Vijay Daita, but the team grid lists one TA as "TBD". Recheck 2026-11-11 (site bundle read with curl): the team grid now lists Isaac Kan (head TA), Vijay Daita and Patrick Hua.
 - **Recheck 2026-11-24.** Read through a consultant's web reader and the GitHub API (the course site's overview, the assignments repo's `master` history and the Week 6 handout); the Fall 2026 syllabus was read separately from the course's Google Doc, exported as text on 2026-11-24 (see stanford-cs146s-fall2026-verified.md). Changed: the Fall 2026 assignment table adds Week 6, "Agent Cost-Optimization" (published 2026-11-19, scorer correction 2026-11-23); `master` now holds weeks 1-6. The Fall 2025 rows are unchanged. Not verified: the site's syllabus bundle (the web reader showed only the Overview tab, and the former Next.js chunk could not be fetched). Next rechecks proposed in the reply: 2026-11-25 for the syllabus bundle and 2026-12-04 for both Week 10 sessions.
+- **Recheck 2026-12-17.** Read through a consultant's web reader (read-only); Chrome was not used. The Fall 2026 site (https://themodernsoftware.dev/) still exposes only its overview. The assignments repository (https://github.com/mihail911/modern-software-dev-assignments) still lists weeks 1-6 on `master`, and the Week 6 handout (https://raw.githubusercontent.com/mihail911/modern-software-dev-assignments/master/week6/assignment.md) was confirmed, including the Switchyard incident, unattended execution and held-out evaluation already recorded. No new rows. The client-rendered syllabus remained inaccessible through the web reader, so additional W8-W10 slides, transcripts, readings, recordings and any final-project handout are unverified. The Dec 10 calendar endpoint comes from the previously verified research file, not from this check. The Fall 2025 archive (https://themodernsoftware.dev/fall2025) and the Fall 2025 and Fall 2026 assignment rows are unchanged. Course ended, no further scheduled recheck.

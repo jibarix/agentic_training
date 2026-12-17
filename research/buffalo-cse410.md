@@ -29,7 +29,7 @@ The schedule is weekly and marked tentative. Each week is one Wednesday session.
 | 12 | Nov 9-13 | Coding agents, testing, CI, observability | Coding agents, testing, CI, observability | n/a | n/a | CODE, DEPLOY |
 | 13 | Nov 16-20 | Applied agents and responsible deployment | Data science, discovery and education agents; responsible deployment | n/a | n/a | APP, DEPLOY |
 | 14 | Nov 23-28 | No class (Thanksgiving) | Independent work on report and demo | n/a | n/a | ORG |
-| 15 | Nov 30-Dec 7 (Wed Dec 2) | Final demos, critique, synthesis | Team demos | n/a | n/a | ORG |
+| 15 | Nov 30-Dec 7 (Wed Dec 2) | Final demos, critique, synthesis | Team demonstrations and evidence-based evaluation of agent usefulness (topic wording from the 2026-12-17 recheck) | n/a | n/a | ORG |
 | Final | Dec 9-16 | Final project submission | Final report and repository at exam time | n/a | n/a | ORG |
 
 ## Assignments / Projects
@@ -62,3 +62,4 @@ The schedule is weekly and marked tentative. Each week is one Wednesday session.
 - No public slides, videos or starter code. The tags come from the week topics only.
 - The page shows no 410 vs 510 differences in workload.
 - Recheck 2026-11-11 (page fetched with curl, headers and full text; no Chrome). No changes. The server's Last-Modified date is 2026-09-06, and the text matches the lecture and assignment tables above. The page still links only external references (no slides, labs, code or subpages). Probes of slides/, labs/, lectures/, materials/, schedule.html and syllabus.html all return 404, and the parent 2026_fall/ folder lists only cse410ae/. The schedule also lists a Math mini-assignment 2 (assigned week 5, due week 8) with no description, so it has no row. Next recheck: 2026-12-03 (after the Dec 2 final demos), mainly to see whether any project or lab material is posted. The page has not changed since September, so an earlier check is unlikely to find anything.
+- **Recheck 2026-12-17.** Read through a consultant's web reader (read-only); Chrome was not used. Last checked 2026-12-17. The published schedule (15 weeks, five labs, Useful Bounded Agent project) and assignment descriptions are unchanged. Changed: the week 15 topic wording. No additional slides, recordings, handouts or assigned readings were found, and the second mathematics mini-assignment still has no description. Course ended, no further recheck.
