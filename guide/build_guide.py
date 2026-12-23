@@ -614,10 +614,12 @@ The modules map onto the design phases: \hyperlink{mod-ARCH}{\tg{ARCH}} for Phas
 \item In hands-on lists, ``Starter code'' means the assignment has a public repository or download, ``Spec'' links to a written specification with no code, and ``Resources'' links to benchmarks or data sources the project builds on.
 \end{itemize}
 \section{A note on currency}
-The material spans Spring 2024 (TinyAgent) to courses that ran into December 2026. Two things change fast. (1)~\textbf{MCP:} the 2026-07-28 revision made the protocol stateless (see \hyperref[sup-mcp]{the MCP supplement}), so earlier lectures teach the older handshake. (2)~\textbf{Model names and SDKs:} courses use whatever was current when they ran. Learn the concepts from the lectures and take API details from current documentation.
+The material spans Spring 2024 (TinyAgent) to courses that ran into December 2026. Two things change fast. (1)~\textbf{MCP:} the 2026-07-28 revision made the protocol stateless (see \hyperref[sup-mcp]{the MCP supplement}). Material that teaches the older initialize handshake is out of date on that point, whatever its date: one October 2026 lecture still assigns the 2025-06-18 specification. (2)~\textbf{Model names and SDKs:} courses use whatever was current when they ran. Learn the concepts from the lectures and take API details from current documentation.
+
+\textbf{Course status} (checked December 22, 2026). A course card carries a status line when its material has dated. \emph{Superseded} means a newer run of the same course covers it; the old card is kept for what the newer run lacks. \emph{Archived} means its main exercises no longer run as written, because models or services they depend on are gone; it is kept for its ideas and left out of the learning tracks. \emph{Current, with dated details} lists the parts to update as you go. A course's age alone does not retire it; this follows how maintained course lists and curricula handle old material, and it is a working rule, not a measured one.
 \section{Caveats}
 \begin{itemize}
-\item The latest public-source recheck was December~17, 2026. The course research notes describe coverage and, where recorded, the date of the last check. As of December~17, Northeastern and JHU still had final presentations scheduled; the other Fall 2026 offerings had reached the end of their published calendars. Five courses were added on December~22 (Columbia, CMU 24-880, CU Boulder Fall, Georgia State, Leiden) and read that day.
+\item The latest end-of-semester public-source recheck was December~17, 2026; a targeted check of course status (the status lines on course cards) was made on December~22. The course research notes describe coverage and, where recorded, the date of the last check. As of December~17, Northeastern and JHU still had final presentations scheduled; the other Fall 2026 offerings had reached the end of their published calendars. Five courses were added on December~22 (Columbia, CMU 24-880, CU Boulder Fall, Georgia State, Leiden) and read that day.
 \item Tags were assigned from session titles, listed topics and readings. They are a navigation aid, and some sessions could reasonably be tagged differently.
 \item Some slide decks could not be read (several Mannheim PDFs, a few UVA PPTX files, JHU lectures 7, 8, 10, 13 and 14, the CMU 24-880 decks), so their topics are inferred from the titles.
 \item Only some repositories state a licence (UW CS 839, TinyAgent and OpenClaw are MIT). Check each licence before redistributing course material; linking is always safe.
@@ -788,6 +790,8 @@ def part_catalog(D):
                      ("Public materials", "Slides: %s; video: %s; code: %s" % (esc(c["slides"]), esc(c["video"]), esc(c["codepub"]))),
                      ("Best for", esc(c["best"]))):
             D(r"%s & %s\\" % (k, v))
+        if c.get("status"):
+            D(r"Status & %s\\" % esc(c["status"]))
         D(r"\bottomrule\end{tabularx}}", "", X(c["overview"]))
         D(r"\section{Lectures}")
         D(r"{\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{longtable}{P{0.45cm} P{2.9cm} P{4.0cm} P{3.9cm} P{3.5cm} P{1.5cm}}",
@@ -854,7 +858,7 @@ def main():
 CMU 11-768 $\cdot$ Stanford CS146S (2025, 2026) $\cdot$ Northeastern Agentic AI $\cdot$ Harvard CS 2680 $\cdot$ Stanford CS 329Z $\cdot$ Michigan EECS 498 $\cdot$ Buffalo CSE 410/510 $\cdot$ UVA CS 6501 $\cdot$ UW--Madison CS 839 $\cdot$ JHU Machine Programming $\cdot$ CU Boulder CSCI 7000 (Spring and Fall 2026) $\cdot$ Mannheim IE 685/686 $\cdot$ UChicago AI Agents for Social Science $\cdot$ Columbia COMS W4995 $\cdot$ CMU 24-880 $\cdot$ Georgia State CIS 4394 $\cdot$ Leiden Agentic LLMs $\cdot$ Stanford CS329A $\cdot$ Stanford CS329T $\cdot$ Berkeley Agentic AI (Fall 2025) $\cdot$ Berkeley Advanced LLM Agents (Spring 2025)\\[4pt]
 plus MCP, Anthropic Engineering, OpenClaw, Berkeley TinyAgent and Colab
 \end{minipage}\vfill
-{\small Latest recheck of existing courses: December 17, 2026. Five new courses checked December 22, 2026.\\ All materials belong to their respective authors. This guide only links to them.\\[6pt]
+{\small Latest end-of-semester recheck of existing courses: December 17, 2026. Course status and five new courses checked December 22, 2026.\\ All materials belong to their respective authors. This guide only links to them.\\[6pt]
 \emph{Use of AI tools.} I am the sole author. Claude (Anthropic, through Claude Code) searched for the courses, read their public pages and drafted the summaries and structure under my direction. The descriptions are summaries, each linked to its source; course and reading titles follow their sources, sometimes shortened or given as a model name (for example, InstructGPT), and some session titles are descriptive labels based on the published topics or readings. For the Module~5 addition on extraction errors, Codex (OpenAI) searched for the evidence and reviewed the draft, and Claude checked the figures against the papers and drafted the text. For the security additions to Modules 4, 5 and 12, Codex searched for the evidence, Claude checked each figure against its source and drafted the text, and a second model reviewed the draft. For the five courses added on December 22, 2026 (Columbia, CMU 24-880, CU Boulder Fall, Georgia State, Leiden), Codex read the public course pages and drafted the research tables, and Claude checked them and drafted the course cards. I am responsible for the content.\par}
 \end{titlepage}""" % ((len(C.COURSES),) + stats()))
     D(r"\hypertarget{toc}{}\tableofcontents")

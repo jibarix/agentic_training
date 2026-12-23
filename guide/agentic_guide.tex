@@ -65,7 +65,7 @@
 CMU 11-768 $\cdot$ Stanford CS146S (2025, 2026) $\cdot$ Northeastern Agentic AI $\cdot$ Harvard CS 2680 $\cdot$ Stanford CS 329Z $\cdot$ Michigan EECS 498 $\cdot$ Buffalo CSE 410/510 $\cdot$ UVA CS 6501 $\cdot$ UW--Madison CS 839 $\cdot$ JHU Machine Programming $\cdot$ CU Boulder CSCI 7000 (Spring and Fall 2026) $\cdot$ Mannheim IE 685/686 $\cdot$ UChicago AI Agents for Social Science $\cdot$ Columbia COMS W4995 $\cdot$ CMU 24-880 $\cdot$ Georgia State CIS 4394 $\cdot$ Leiden Agentic LLMs $\cdot$ Stanford CS329A $\cdot$ Stanford CS329T $\cdot$ Berkeley Agentic AI (Fall 2025) $\cdot$ Berkeley Advanced LLM Agents (Spring 2025)\\[4pt]
 plus MCP, Anthropic Engineering, OpenClaw, Berkeley TinyAgent and Colab
 \end{minipage}\vfill
-{\small Latest recheck of existing courses: December 17, 2026. Five new courses checked December 22, 2026.\\ All materials belong to their respective authors. This guide only links to them.\\[6pt]
+{\small Latest end-of-semester recheck of existing courses: December 17, 2026. Course status and five new courses checked December 22, 2026.\\ All materials belong to their respective authors. This guide only links to them.\\[6pt]
 \emph{Use of AI tools.} I am the sole author. Claude (Anthropic, through Claude Code) searched for the courses, read their public pages and drafted the summaries and structure under my direction. The descriptions are summaries, each linked to its source; course and reading titles follow their sources, sometimes shortened or given as a model name (for example, InstructGPT), and some session titles are descriptive labels based on the published topics or readings. For the Module~5 addition on extraction errors, Codex (OpenAI) searched for the evidence and reviewed the draft, and Claude checked the figures against the papers and drafted the text. For the security additions to Modules 4, 5 and 12, Codex searched for the evidence, Claude checked each figure against its source and drafted the text, and a second model reviewed the draft. For the five courses added on December 22, 2026 (Columbia, CMU 24-880, CU Boulder Fall, Georgia State, Leiden), Codex read the public course pages and drafted the research tables, and Claude checked them and drafted the course cards. I am responsible for the content.\par}
 \end{titlepage}
 \hypertarget{toc}{}\tableofcontents
@@ -98,10 +98,12 @@ The modules map onto the design phases: \hyperlink{mod-ARCH}{\tg{ARCH}} for Phas
 \item In hands-on lists, ``Starter code'' means the assignment has a public repository or download, ``Spec'' links to a written specification with no code, and ``Resources'' links to benchmarks or data sources the project builds on.
 \end{itemize}
 \section{A note on currency}
-The material spans Spring 2024 (TinyAgent) to courses that ran into December 2026. Two things change fast. (1)~\textbf{MCP:} the 2026-07-28 revision made the protocol stateless (see \hyperref[sup-mcp]{the MCP supplement}), so earlier lectures teach the older handshake. (2)~\textbf{Model names and SDKs:} courses use whatever was current when they ran. Learn the concepts from the lectures and take API details from current documentation.
+The material spans Spring 2024 (TinyAgent) to courses that ran into December 2026. Two things change fast. (1)~\textbf{MCP:} the 2026-07-28 revision made the protocol stateless (see \hyperref[sup-mcp]{the MCP supplement}). Material that teaches the older initialize handshake is out of date on that point, whatever its date: one October 2026 lecture still assigns the 2025-06-18 specification. (2)~\textbf{Model names and SDKs:} courses use whatever was current when they ran. Learn the concepts from the lectures and take API details from current documentation.
+
+\textbf{Course status} (checked December 22, 2026). A course card carries a status line when its material has dated. \emph{Superseded} means a newer run of the same course covers it; the old card is kept for what the newer run lacks. \emph{Archived} means its main exercises no longer run as written, because models or services they depend on are gone; it is kept for its ideas and left out of the learning tracks. \emph{Current, with dated details} lists the parts to update as you go. A course's age alone does not retire it; this follows how maintained course lists and curricula handle old material, and it is a working rule, not a measured one.
 \section{Caveats}
 \begin{itemize}
-\item The latest public-source recheck was December~17, 2026. The course research notes describe coverage and, where recorded, the date of the last check. As of December~17, Northeastern and JHU still had final presentations scheduled; the other Fall 2026 offerings had reached the end of their published calendars. Five courses were added on December~22 (Columbia, CMU 24-880, CU Boulder Fall, Georgia State, Leiden) and read that day.
+\item The latest end-of-semester public-source recheck was December~17, 2026; a targeted check of course status (the status lines on course cards) was made on December~22. The course research notes describe coverage and, where recorded, the date of the last check. As of December~17, Northeastern and JHU still had final presentations scheduled; the other Fall 2026 offerings had reached the end of their published calendars. Five courses were added on December~22 (Columbia, CMU 24-880, CU Boulder Fall, Georgia State, Leiden) and read that day.
 \item Tags were assigned from session titles, listed topics and readings. They are a navigation aid, and some sessions could reasonably be tagged differently.
 \item Some slide decks could not be read (several Mannheim PDFs, a few UVA PPTX files, JHU lectures 7, 8, 10, 13 and 14, the CMU 24-880 decks), so their topics are inferred from the titles.
 \item Only some repositories state a licence (UW CS 839, TinyAgent and OpenClaw are MIT). Check each licence before redistributing course material; linking is always safe.
@@ -209,26 +211,26 @@ Choose a track by goal. All tracks assume Python fluency. Track~C also assumes b
 \section{Track C: Agent Researcher / Trainer}
 \textbf{For:} You want to train agentic models and do research-grade evaluation.\par
 \textbf{Path:} \hyperlink{mod-FND}{M1} $\rightarrow$ \hyperlink{mod-ARCH}{M2} $\rightarrow$ \hyperlink{mod-TOOL}{M3} $\rightarrow$ \hyperlink{mod-MEM}{M5} $\rightarrow$ \hyperlink{mod-RSN}{M6} $\rightarrow$ \hyperlink{mod-EVAL}{M10} $\rightarrow$ \hyperlink{mod-TRAIN}{M11} $\rightarrow$ \hyperlink{mod-MULTI}{M7} $\rightarrow$ \hyperlink{mod-SAFE}{M12} $\rightarrow$ \hyperlink{mod-APP}{M14}\par
-\textbf{Spine courses:} CMU 11-768 end to end (all three assignments), with UW CS 839 and CU Boulder reading lists; Stanford CS329A for test-time compute and self-improvement, and the two Berkeley series for current research talks.\par
+\textbf{Spine courses:} CMU 11-768 end to end (all three assignments), with UW CS 839 and CU Boulder reading lists, and the Berkeley Fall 2025 series for current research talks.\par
 \textbf{Capstone:} The CMU pipeline: \hyperlink{asg-CMU-1}{\textbf{CMU: A1: Build an Agent Harness}} $\rightarrow$ \hyperlink{asg-CMU-2}{\textbf{CMU: A2: Evaluating a Data-Visualization Agent}} $\rightarrow$ \hyperlink{asg-CMU-3}{\textbf{CMU: A3: Agentic RL Training, "scottyrl"}}, then a research question framed as Northeastern requires (mechanism $\rightarrow$ manipulation $\rightarrow$ measured behavior).\par
 \section{A 16-Week Self-Study Plan}\hypertarget{plan16}{}
 Roughly 8--10 hours a week: watch or read the listed sessions (slides first, then papers), then build. The plan follows Track~A but includes the core of B and C. Adjust it freely.
 {\footnotesize\begin{longtable}{c P{2.4cm} P{6.4cm} P{6.4cm}}
 \toprule Wk & Module & Watch / read & Build\\ \midrule\endhead
-1 & \hyperlink{mod-SETUP}{SETUP}, \hyperlink{mod-FND}{FND} & \hyperlink{lec-NEU-2}{Northeastern~2}, \hyperlink{lec-NEU-3}{Northeastern~3}, \hyperlink{lec-STAN25-2}{Stanford '25~2} & \hyperlink{asg-UVA-1}{\textbf{UVA: Topic 1 portfolio: Running an LLM}}; \hyperlink{asg-STAN25-1}{\textbf{Stanford '25: Week 1 --- Prompting Techniques}}\\ \midrule
+1 & \hyperlink{mod-SETUP}{SETUP}, \hyperlink{mod-FND}{FND} & \hyperlink{lec-NEU-2}{Northeastern~2}, \hyperlink{lec-NEU-3}{Northeastern~3}, \hyperlink{lec-MANN-3}{Mannheim~3} & \hyperlink{asg-UVA-1}{\textbf{UVA: Topic 1 portfolio: Running an LLM}}; \hyperlink{asg-STAN25-1}{\textbf{Stanford '25: Week 1 --- Prompting Techniques}}\\ \midrule
 2 & \hyperlink{mod-ARCH}{ARCH} & \hyperlink{lec-CMU-1}{CMU~1}, \hyperlink{lec-STAN26-1}{Stanford '26~1}, \hyperlink{lec-UW-2}{UW-Madison~2} & Raw ReAct loop from scratch (start \hyperlink{asg-UW-1}{\textbf{UW-Madison: Build a Coding Agent}})\\ \midrule
 3 & \hyperlink{mod-TOOL}{TOOL} & \hyperlink{lec-CMU-2}{CMU~2}, \hyperlink{lec-UVA-5}{UVA~5}, \hyperlink{lec-UVA-7}{UVA~7} & \hyperlink{asg-UVA-3}{\textbf{UVA: Topic 3 portfolio: Tool use}}; \hyperlink{asg-UB-1}{\textbf{Buffalo: Lab 1: A Minimal Tool-Using Agent}}\\ \midrule
 4 & \hyperlink{mod-MCP}{MCP} & MCP docs, \hyperlink{lec-STAN26-4}{Stanford '26~4}, \hyperlink{lec-JHU-8}{JHU~8}--\hyperlink{lec-JHU-9}{JHU~9} & \hyperlink{asg-STAN26-2}{\textbf{Stanford '26: Week 2 --- Build an MCP Server for a Third-Party API}}\\ \midrule
 5 & \hyperlink{mod-MEM}{MEM (context)} & \hyperlink{lec-CMU-3}{CMU~3}, \hyperlink{lec-CMU-4}{CMU~4}, \hyperlink{lec-NEU-7}{Northeastern~7} & Add compaction and skills to your agent (\hyperlink{asg-STAN26-3}{\textbf{Stanford '26: Week 3 --- Author a Skill}})\\ \midrule
 6 & \hyperlink{mod-MEM}{MEM (RAG)} & \hyperlink{lec-NEU-8}{Northeastern~8}, \hyperlink{lec-NEU-9}{Northeastern~9}, \hyperlink{lec-UVA-9}{UVA~9} & \hyperlink{asg-UVA-5}{\textbf{UVA: Topic 5: RAG experiments}}; \hyperlink{asg-UB-2}{\textbf{Buffalo: Lab 2: Retrieval and Memory}}\\ \midrule
 7 & \hyperlink{mod-ARCH}{ARCH (graphs)} & \hyperlink{lec-NEU-6}{Northeastern~6}, \hyperlink{lec-UVA-3}{UVA~3}, \hyperlink{lec-CMU-15}{CMU~15} & \hyperlink{asg-UB-3}{\textbf{Buffalo: Lab 3: Workflow Graphs and State Machines}}; \hyperlink{asg-NEU-1}{\textbf{Northeastern: DADA1: The Trip Planner Agent}}\\ \midrule
-8 & \hyperlink{mod-RSN}{RSN} & \hyperlink{lec-CMU-5}{CMU~5}, \hyperlink{lec-NEU-10}{Northeastern~10}, \hyperlink{lec-S329A-2}{Stanford 329A~2}; before A1: \hyperlink{lec-JHU-2}{JHU~2}--\hyperlink{lec-JHU-4}{JHU~4} & \hyperlink{asg-JHU-1}{\textbf{JHU: A1: Inductive Synthesis}}\\ \midrule
+8 & \hyperlink{mod-RSN}{RSN} & \hyperlink{lec-CMU-5}{CMU~5}, \hyperlink{lec-NEU-10}{Northeastern~10}; before A1: \hyperlink{lec-JHU-2}{JHU~2}--\hyperlink{lec-JHU-4}{JHU~4} & \hyperlink{asg-JHU-1}{\textbf{JHU: A1: Inductive Synthesis}}\\ \midrule
 9 & \hyperlink{mod-CODE}{CODE} & \hyperlink{lec-CMU-6}{CMU~6}, \hyperlink{lec-STAN26-2}{Stanford '26~2}, \hyperlink{lec-UW-5}{UW-Madison~5}--\hyperlink{lec-UW-6}{UW-Madison~6} & \hyperlink{asg-CMU-1}{\textbf{CMU: A1: Build an Agent Harness}} or \hyperlink{asg-JHU-3}{\textbf{JHU: A3: Coding LLM Agents}}\\ \midrule
-10 & \hyperlink{mod-EVAL}{EVAL} & \hyperlink{lec-NEU-18}{Northeastern~18}, \hyperlink{lec-UB-9}{Buffalo~9}, \hyperlink{lec-S329T-7}{Stanford 329T~7}, \hyperlink{lec-BRKAG-5}{Berkeley '25~5} & \hyperlink{asg-CMU-2}{\textbf{CMU: A2: Evaluating a Data-Visualization Agent}} or \hyperlink{asg-JHU-2}{\textbf{JHU: A2: Evaluating Coding LLMs}} (pick one; each fills the week. Do the other later as a multi-week project)\\ \midrule
+10 & \hyperlink{mod-EVAL}{EVAL} & \hyperlink{lec-NEU-18}{Northeastern~18}, \hyperlink{lec-UB-9}{Buffalo~9}, \hyperlink{lec-BRKAG-5}{Berkeley '25~5} & \hyperlink{asg-CMU-2}{\textbf{CMU: A2: Evaluating a Data-Visualization Agent}} or \hyperlink{asg-JHU-2}{\textbf{JHU: A2: Evaluating Coding LLMs}} (pick one; each fills the week. Do the other later as a multi-week project)\\ \midrule
 11 & \hyperlink{mod-MULTI}{MULTI} & \hyperlink{lec-NEU-12}{Northeastern~12}--\hyperlink{lec-NEU-14}{Northeastern~14}, \hyperlink{lec-UW-20}{UW-Madison~20} & \hyperlink{asg-UVA-7}{\textbf{UVA: Topic 7: MCP + A2A}} (A2A)\\ \midrule
 12 & \hyperlink{mod-WEB}{WEB} & \hyperlink{lec-CMU-7}{CMU~7}, \hyperlink{lec-UVA-10}{UVA~10} & \hyperlink{asg-UVA-6}{\textbf{UVA: Topic 6: VLM agents}}\\ \midrule
 13 & \hyperlink{mod-TRAIN}{TRAIN (SFT)} & \hyperlink{lec-CMU-8}{CMU~8}, \hyperlink{lec-UVA-13}{UVA~13}, TinyAgent & \hyperlink{asg-UVA-8}{\textbf{UVA: Topic 8: Text-to-SQL fine-tuning}}\\ \midrule
-14 & \hyperlink{mod-TRAIN}{TRAIN (RL)} & \hyperlink{lec-CMU-9}{CMU~9}, \hyperlink{lec-CMU-11}{CMU~11}, \hyperlink{lec-CMU-12}{CMU~12}, \hyperlink{lec-S329A-6}{Stanford 329A~6} & \hyperlink{asg-CMU-3}{\textbf{CMU: A3: Agentic RL Training, "scottyrl"}}\\ \midrule
+14 & \hyperlink{mod-TRAIN}{TRAIN (RL)} & \hyperlink{lec-CMU-9}{CMU~9}, \hyperlink{lec-CMU-11}{CMU~11}, \hyperlink{lec-CMU-12}{CMU~12} & \hyperlink{asg-CMU-3}{\textbf{CMU: A3: Agentic RL Training, "scottyrl"}}\\ \midrule
 15 & \hyperlink{mod-SAFE}{SAFE} & \hyperlink{lec-CMU-13}{CMU~13}, \hyperlink{lec-UW-11}{UW-Madison~11}--\hyperlink{lec-UW-12}{UW-Madison~12}, \hyperlink{lec-UB-10}{Buffalo~10}, \hyperlink{lec-BRKAG-13}{Berkeley '25~13} & \hyperlink{asg-UB-5}{\textbf{Buffalo: Lab 5: Human-in-the-Loop and Safety Boundaries}}\\ \midrule
 16 & \hyperlink{mod-DEPLOY}{DEPLOY}, \hyperlink{mod-APP}{APP} & \hyperlink{lec-NEU-19}{Northeastern~19}, \hyperlink{lec-STAN26-15}{Stanford '26~15}, \hyperlink{lec-CMU-10}{CMU~10} & Capstone (\hyperlink{asg-UB-7}{\textbf{Buffalo: Final Team Project: Useful Bounded Agent}})\\ \midrule
 \end{longtable}}
@@ -243,7 +245,7 @@ Roughly 8--10 hours a week: watch or read the listed sessions (slides first, the
 Every course here assumes a small workbench, and setting it up once saves friction later.
 \begin{itemize}
 \item \textbf{Python environment.} CMU and Northeastern use \texttt{uv}; Stanford '25 used Poetry/Conda. Keep one virtual environment per course repository.
-\item \textbf{Models.} You need at least one hosted API key (the courses use OpenAI, Anthropic via Bedrock, Gemini and OpenRouter) and, optionally, a local runtime (Ollama is used by Northeastern, UVA and Stanford '25) for cheap, private experiments with small open models.
+\item \textbf{Models.} Some exercises need a hosted API key (the courses use OpenAI, Anthropic via Bedrock, Gemini and OpenRouter). Others run on a local model with no key, such as Georgia State's local tool-calling and RAG labs. A local runtime (Ollama is used by Northeastern, UVA and Stanford '25) also serves cheap, private experiments with small open models.
 \item \textbf{Sandboxes.} Agents execute code. CMU runs tools in Modal sandboxes. Colab is the zero-install choice for notebooks. Never let an agent you are developing run commands directly on the machine that holds your credentials.
 \item \textbf{Tracing.} Log every model call and tool call from day one (plain JSONL is enough). Every evaluation and debugging lecture assumes you have traces.
 \end{itemize}
@@ -268,13 +270,12 @@ An agent is only as good as the model in its loop, and most agent bugs trace bac
 \item \textbf{Pre-training} produces a next-token predictor. \textbf{Post-training} (instruction tuning, RLHF/RL) turns it into an assistant that follows \emph{chat templates}: role-tagged messages, and for agents, tool-call and tool-result segments. CMU's tool-use lecture shows how those templates encode function calls.
 \item \textbf{Prompting} is programming in natural language. Few-shot examples, chain-of-thought, self-consistency and explicit output schemas are the basic toolkit. Structured output (JSON or typed objects) is what makes a model's response machine-actionable.
 \item \textbf{Cost and latency} scale with tokens, so an agent's prompt is a budget. Context-window limits and KV-cache pricing return in \hyperlink{mod-MEM}{Module~5 (Memory, Retrieval and Context Engineering)} and \hyperlink{mod-DEPLOY}{Module~13 (Deployment, Efficiency and Operations)}.
-\item \textbf{Small versus large models.} UVA's first reading argues that small language models are the future of agentic AI, and the TinyAgent supplement shows a 1.1B model beating a frontier model on a narrow toolset.
+\item \textbf{Small versus large models.} UVA's first reading argues that small language models are the future of agentic AI, and the TinyAgent supplement shows a 1.1B model beating GPT-4-Turbo, a 2024 frontier model, on a narrow toolset.
 \end{itemize}
 \section{Curated learning sequence}
 \begin{enumerate}
 \item \hyperlink{lec-NEU-2}{Northeastern~2 \emph{LLM Foundations (I)}} --- Transformers, autoregressive generation, base versus instruction-tuned models (with a local model).
 \item \hyperlink{lec-NEU-3}{Northeastern~3 \emph{LLM Foundations (II)}} --- InstructGPT, CoT, and the LLM API basics notebook.
-\item \hyperlink{lec-STAN25-1}{Stanford '25~1 \emph{Introduction and how an LLM is made}} and \hyperlink{lec-STAN25-2}{Stanford '25~2 \emph{Power prompting for LLMs}} --- How an LLM is made, then power prompting (slides).
 \item \hyperlink{lec-MANN-1}{Mannheim~1 \emph{Introduction to LLMs and LLM Agents}}--\hyperlink{lec-MANN-3}{Mannheim~3} --- Compact decks on LLM basics, post-training and prompt engineering.
 \item \hyperlink{lec-UVA-1}{UVA~1 \emph{Topic 1: Running an LLM}} --- Benchmark Llama-3.2-1B on MMLU across hardware and quantization settings.
 \end{enumerate}
@@ -283,8 +284,8 @@ An agent is only as good as the model in its loop, and most agent bugs trace bac
 \toprule Course & \# & Title (links to catalogue row) & Materials & Tags\\ \midrule\endhead
 \hyperlink{course-STAN26}{Stanford '26} & 2 & \hyperlink{lec-STAN26-2}{How SOTA coding agents are designed: deep dive into system prompts} & \href{https://themodernsoftware.dev/}{[course site]} & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-FND}{\tg{FND}}\\
 \hyperlink{course-STAN26}{Stanford '26} & 3 & \hyperlink{lec-STAN26-3}{Advanced prompting + agentic dev frameworks (RePPIT, spec-driven development)} & \href{https://themodernsoftware.dev/}{[course site]} & \hyperlink{mod-FND}{\tg{FND}} \hyperlink{mod-MEM}{\tg{MEM}}\\
-\hyperlink{course-STAN25}{Stanford '25} & 1 & $\star$\,\hyperlink{lec-STAN25-1}{Introduction and how an LLM is made} & \href{https://docs.google.com/presentation/d/1zT2Ofy88cajLTLkd7TcuSM4BCELvF9qQdHmlz33i4t0/edit?usp=sharing}{[slides]} & \tg{ORG} \hyperlink{mod-FND}{\tg{FND}}\\
-\hyperlink{course-STAN25}{Stanford '25} & 2 & $\star$\,\hyperlink{lec-STAN25-2}{Power prompting for LLMs} & \href{https://docs.google.com/presentation/d/1MIhw8p6TLGdbQ9TcxhXSs5BaPf5d_h77QY70RHNfeGs/edit?usp=drive_link}{[slides]} & \hyperlink{mod-FND}{\tg{FND}} \hyperlink{mod-RSN}{\tg{RSN}}\\
+\hyperlink{course-STAN25}{Stanford '25} & 1 & \hyperlink{lec-STAN25-1}{Introduction and how an LLM is made} & \href{https://docs.google.com/presentation/d/1zT2Ofy88cajLTLkd7TcuSM4BCELvF9qQdHmlz33i4t0/edit?usp=sharing}{[slides]} & \tg{ORG} \hyperlink{mod-FND}{\tg{FND}}\\
+\hyperlink{course-STAN25}{Stanford '25} & 2 & \hyperlink{lec-STAN25-2}{Power prompting for LLMs} & \href{https://docs.google.com/presentation/d/1MIhw8p6TLGdbQ9TcxhXSs5BaPf5d_h77QY70RHNfeGs/edit?usp=drive_link}{[slides]} & \hyperlink{mod-FND}{\tg{FND}} \hyperlink{mod-RSN}{\tg{RSN}}\\
 \hyperlink{course-UMICH}{Michigan} & 2 & \hyperlink{lec-UMICH-2}{How LLMs Code (Under the Hood)} & \href{https://github.com/eecs498-aase/materials/blob/main/lectures/L02/slides.pdf}{[slides]} \href{https://eecs498-aase.github.io/podcast/}{[podcast]} & \hyperlink{mod-FND}{\tg{FND}}\\
 \hyperlink{course-UMICH}{Michigan} & 3 & \hyperlink{lec-UMICH-3}{The Big Three: Context, Model, Prompt} & \href{https://github.com/eecs498-aase/materials/blob/main/lectures/L03/slides.pdf}{[slides]} \href{https://github.com/eecs498-aase/materials/tree/main/demos/L03-transcript-analytics}{[demo]} \href{https://eecs498-aase.github.io/podcast/}{[podcast]} & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-FND}{\tg{FND}}\\
 \hyperlink{course-UMICH}{Michigan} & 7 & \hyperlink{lec-UMICH-7}{Inside the Call: Messages, Streams, and Tool Calls} & \href{https://github.com/eecs498-aase/materials/blob/main/lectures/L07/slides.pdf}{[slides]} & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-FND}{\tg{FND}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
@@ -516,9 +517,9 @@ The readings cover several approaches: MRKL, PAL (program-aided reasoning), Tool
 \begin{enumerate}
 \item \hyperlink{lec-CMU-2}{CMU~2 \emph{Capabilities 1: Tool Use}} --- Tool use end to end: APIs, chat templates, CodeAct, constrained decoding, BFCL (slides + video).
 \item \hyperlink{lec-UVA-5}{UVA~5 \emph{Topic 3: Agent Tool Use (online)}} --- Lab: manual tool handling with a calculator, the OpenAI tool format, tool forcing.
-\item \hyperlink{lec-UVA-7}{UVA~7 \emph{Topic 4: Exploring Tools}} --- ToolNode versus \texttt{create\_react\_agent}, parallel tool dispatch, a 2-hour mini project.
+\item \hyperlink{lec-UVA-7}{UVA~7 \emph{Topic 4: Exploring Tools}} --- ToolNode versus \texttt{create\_react\_agent} (deprecated in LangGraph v1; its successor is LangChain's \texttt{create\_agent}), parallel tool dispatch, a 2-hour mini project.
 \item \hyperlink{lec-NEU-5}{Northeastern~5 \emph{Tool-Calling}} --- ReAct support agent, tools-versus-model design rules, deploy to HF Spaces.
-\item \hyperlink{lec-CU-11}{CU Boulder Spring~11 \emph{Reflexion \& Toolformer (students)}} and \hyperlink{lec-CU-12}{CU Boulder Spring~12 \emph{Gorilla \& PAL (students)}} --- Research reading: Reflexion/Toolformer, then Gorilla/PAL.
+\item \hyperlink{lec-CUF26-8}{CU Boulder Fall~8 \emph{ReAct and Reflexion}} and \hyperlink{lec-CUF26-10}{CU Boulder Fall~10 \emph{Toolformer and Gorilla}} --- Research reading: ReAct/Reflexion, then Toolformer/Gorilla.
 \item Supplement: \hyperref[sup-tinyagent]{TinyAgent} --- Tool RAG and small-model function calling at the edge.
 \item \hyperlink{lec-S329Z-4}{Stanford 329Z~4 \emph{Tool Use \& Function Calling (Diyi Yang)}} --- From REST APIs to function calling to MCP, measured with BFCL and $\tau$-bench (slides + video).
 \item \hyperlink{lec-UMICH-7}{Michigan~7 \emph{Inside the Call: Messages, Streams, and Tool Calls}} --- A Chat Completions request on the wire: messages, streaming and tool calls (slides with speaker notes).
@@ -545,8 +546,8 @@ The readings cover several approaches: MRKL, PAL (program-aided reasoning), Tool
 \hyperlink{course-UW}{UW-Madison} & 2 & \hyperlink{lec-UW-2}{Building agents} & \href{https://github.com/barghouthi/ai-agents/blob/main/demos/agents.ipynb}{[GitHub]} & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
 \hyperlink{course-UW}{UW-Madison} & 4 & \hyperlink{lec-UW-4}{Reasoning and acting II} & -- & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-RSN}{\tg{RSN}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 9 & \hyperlink{lec-CU-9}{ReAct \& Web API code gen (students)} & -- & \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-EVAL}{\tg{EVAL}}\\
-\hyperlink{course-CU}{CU Boulder Spring} & 11 & $\star$\,\hyperlink{lec-CU-11}{Reflexion \& Toolformer (students)} & -- & \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-TRAIN}{\tg{TRAIN}}\\
-\hyperlink{course-CU}{CU Boulder Spring} & 12 & $\star$\,\hyperlink{lec-CU-12}{Gorilla \& PAL (students)} & -- & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-RSN}{\tg{RSN}}\\
+\hyperlink{course-CU}{CU Boulder Spring} & 11 & \hyperlink{lec-CU-11}{Reflexion \& Toolformer (students)} & -- & \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-TRAIN}{\tg{TRAIN}}\\
+\hyperlink{course-CU}{CU Boulder Spring} & 12 & \hyperlink{lec-CU-12}{Gorilla \& PAL (students)} & -- & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-RSN}{\tg{RSN}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 18 & \hyperlink{lec-CU-18}{RefAgent \& Agentic Skills (students)} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 23 & \hyperlink{lec-CU-23}{SafePro \& ToolDreamer (students)} & -- & \hyperlink{mod-SAFE}{\tg{SAFE}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
 \hyperlink{course-S329A}{Stanford 329A} & 4 & \hyperlink{lec-S329A-4}{Learning from Feedback with Tools/Code} & \href{https://www.youtube.com/watch?v=Lxh9RF5S-K0}{[video]} & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-TRAIN}{\tg{TRAIN}}\\
@@ -557,8 +558,8 @@ The readings cover several approaches: MRKL, PAL (program-aided reasoning), Tool
 \hyperlink{course-CMU880}{CMU 24-880} & 13 & \hyperlink{lec-CMU880-13}{Design Automation and CAD Integration} & -- & \hyperlink{mod-APP}{\tg{APP}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
 \hyperlink{course-CMU880}{CMU 24-880} & 14 & \hyperlink{lec-CMU880-14}{Manufacturing Process Control Agents} & -- & \hyperlink{mod-APP}{\tg{APP}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
 \hyperlink{course-CMU880}{CMU 24-880} & 21 & \hyperlink{lec-CMU880-21}{AI Agents for Robotics} & -- & \hyperlink{mod-APP}{\tg{APP}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
-\hyperlink{course-CUF26}{CU Boulder Fall} & 8 & \hyperlink{lec-CUF26-8}{ReAct and Reflexion} & -- & \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-MEM}{\tg{MEM}}\\
-\hyperlink{course-CUF26}{CU Boulder Fall} & 10 & \hyperlink{lec-CUF26-10}{Toolformer and Gorilla} & -- & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-TRAIN}{\tg{TRAIN}}\\
+\hyperlink{course-CUF26}{CU Boulder Fall} & 8 & $\star$\,\hyperlink{lec-CUF26-8}{ReAct and Reflexion} & -- & \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-MEM}{\tg{MEM}}\\
+\hyperlink{course-CUF26}{CU Boulder Fall} & 10 & $\star$\,\hyperlink{lec-CUF26-10}{Toolformer and Gorilla} & -- & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-TRAIN}{\tg{TRAIN}}\\
 \hyperlink{course-CUF26}{CU Boulder Fall} & 12 & \hyperlink{lec-CUF26-12}{SWE-agent and AutoCodeRover} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
 \hyperlink{course-GSU}{Georgia State} & 4 & \hyperlink{lec-GSU-4}{Reasoning, Planning \& the Agent Loop} & \href{https://xinyufu.org/cis4394-agentic-ai/week4/index.html}{[lesson site]} \href{https://xinyufu.org/cis4394-agentic-ai/week4/langgraph.html}{[LangGraph reference and e...]} \href{https://xinyufu.org/cis4394-agentic-ai/week4/exercises.html}{[readings]} & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
 \hyperlink{course-GSU}{Georgia State} & 5 & \hyperlink{lec-GSU-5}{Tool Use \& Function Calling} & \href{https://xinyufu.org/cis4394-agentic-ai/week5/index.html}{[lesson site]} \href{https://xinyufu.org/cis4394-agentic-ai/week5/local.html}{[local lab]} \href{https://xinyufu.org/cis4394-agentic-ai/materials/CIS4394_Week5_Student_Lab.pdf}{[PDF worksheet]} \href{https://xinyufu.org/cis4394-agentic-ai/week5/exercises.html}{[readings]} & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-EVAL}{\tg{EVAL}} \hyperlink{mod-SAFE}{\tg{SAFE}}\\
@@ -593,7 +594,7 @@ The readings cover several approaches: MRKL, PAL (program-aided reasoning), Tool
 \item Know when to switch from direct tool calls to code execution against MCP, and what A2A adds.
 \end{itemize}
 \section{Core concepts}
-The \textbf{Model Context Protocol} standardizes how tools and context reach an agent: write one server, use it in any host. Read the \hyperref[sup-mcp]{MCP supplement} first, because \textbf{the 2026-07-28 revision made the protocol stateless}, and lectures from before mid-2026 teach the older handshake.
+The \textbf{Model Context Protocol} standardizes how tools and context reach an agent: write one server, use it in any host. Read the \hyperref[sup-mcp]{MCP supplement} first, because \textbf{the 2026-07-28 revision made the protocol stateless}: each request carries its own version and capabilities, and the old initialize handshake is no longer required. Material that teaches the handshake describes the older protocol, whatever its date; Stanford CS329Z's October 2026 lecture still assigns the 2025-06-18 specification.
 \begin{itemize}
 \item \textbf{Primitives:} tools, resources and prompts on the server side, and elicitation on the client side. Transports are stdio (local) and Streamable HTTP (remote, OAuth).
 \item \textbf{Server craft:} typed, composable tools; dry-run modes for write tools; \texttt{readOnlyHint}; structured errors; rate-limit handling; protocol-level tests (Stanford '26 week~2).
@@ -605,7 +606,6 @@ The \textbf{Model Context Protocol} standardizes how tools and context reach an 
 \begin{enumerate}
 \item Supplement: \hyperref[sup-mcp]{MCP docs} --- Architecture, primitives and the 2026-07-28 changes.
 \item \hyperlink{lec-STAN26-4}{Stanford '26~4 \emph{Full introduction to MCP and tool-calling}} --- Full introduction to MCP and tool calling (theory, setup, advanced tool design).
-\item \hyperlink{lec-STAN25-4}{Stanford '25~4 \emph{Building a custom MCP server}} --- Building a custom MCP server (slides + completed exercise).
 \item \hyperlink{lec-JHU-8}{JHU~8 \emph{Agentic Frameworks: Model Context Protocol}} and \hyperlink{lec-JHU-9}{JHU~9 \emph{Agentic Frameworks: Model Context Protocol (2)}} --- Two MCP lectures in a PL/synthesis context (slides).
 \item \hyperlink{lec-UVA-12}{UVA~12 \emph{Topic 7: MCP and A2A}} --- MCP clients for AI2 Asta tools, then A2A agents, a registry and ngrok.
 \item Supplement: \hyperref[sup-codeexec]{Code execution with MCP} --- Then \hyperlink{lec-CU-24}{CU Boulder Spring~24 \emph{Swiss Cheese safety \& MCP design (students)}} for the empirical study.
@@ -615,7 +615,7 @@ The \textbf{Model Context Protocol} standardizes how tools and context reach an 
 {\footnotesize\begin{longtable}{P{1.75cm} P{0.4cm} P{5.75cm} P{4.2cm} P{2.65cm}}
 \toprule Course & \# & Title (links to catalogue row) & Materials & Tags\\ \midrule\endhead
 \hyperlink{course-STAN26}{Stanford '26} & 4 & $\star$\,\hyperlink{lec-STAN26-4}{Full introduction to MCP and tool-calling (theory, setup, advanced tool design)} & \href{https://themodernsoftware.dev/}{[course site]} & \hyperlink{mod-TOOL}{\tg{TOOL}}\\
-\hyperlink{course-STAN25}{Stanford '25} & 4 & $\star$\,\hyperlink{lec-STAN25-4}{Building a custom MCP server} & \href{https://docs.google.com/presentation/d/1zSC2ra77XOUrJeyS85houg1DU7z9hq5Y4ebagTch-5o/edit?usp=drive_link}{[slides]} \href{https://drive.google.com/file/d/1J6lgZWcxPzpCpjujJSnW1aAkCYF6Yxv3/view?usp=drive_link}{[drive.google.com]} & \hyperlink{mod-TOOL}{\tg{TOOL}}\\
+\hyperlink{course-STAN25}{Stanford '25} & 4 & \hyperlink{lec-STAN25-4}{Building a custom MCP server} & \href{https://docs.google.com/presentation/d/1zSC2ra77XOUrJeyS85houg1DU7z9hq5Y4ebagTch-5o/edit?usp=drive_link}{[slides]} \href{https://drive.google.com/file/d/1J6lgZWcxPzpCpjujJSnW1aAkCYF6Yxv3/view?usp=drive_link}{[drive.google.com]} & \hyperlink{mod-TOOL}{\tg{TOOL}}\\
 \hyperlink{course-UMICH}{Michigan} & 13 & \hyperlink{lec-UMICH-13}{Browser Extensions and Assistants You Can Text} & \href{https://github.com/eecs498-aase/materials/blob/main/lectures/L13/slides.pdf}{[slides]} & \hyperlink{mod-WEB}{\tg{WEB}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-DEPLOY}{\tg{DEPLOY}}\\
 \hyperlink{course-S329Z}{Stanford 329Z} & 4 & \hyperlink{lec-S329Z-4}{Tool Use \& Function Calling (Diyi Yang)} & \href{https://web.stanford.edu/class/cs329z/slides/lecture04.pdf}{[slides]} \href{https://youtu.be/s0S38lz6O7M}{[video]} & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-EVAL}{\tg{EVAL}}\\
 \hyperlink{course-HARV}{Harvard} & 2 & \hyperlink{lec-HARV-2}{Agents use I: How Claude Code Works} & \href{https://cs2680.seas.harvard.edu/slides/2_agent_use_1.pdf}{[PDF]} \href{https://cs2680.seas.harvard.edu/readings/sep-09.html}{[cs2680.seas.harvard.edu]} & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-MEM}{\tg{MEM}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
@@ -644,7 +644,6 @@ The \textbf{Model Context Protocol} standardizes how tools and context reach an 
 \section{Hands-on}
 \begin{itemize}
 \item \hyperlink{asg-STAN26-2}{\textbf{Stanford '26: Week 2 --- Build an MCP Server for a Third-Party API}} --- FastMCP server over an OAuth 2.0 API with at least 3 composing tools, a write tool with dry-run, structured errors, readOnlyHint, full auth-code flow with refresh, and a protocol-level test. \textit{Starter code:} \href{https://github.com/mihail911/modern-software-dev-assignments/blob/master/week2/assignment.md}{[GitHub]}
-\item \hyperlink{asg-STAN25-3}{\textbf{Stanford '25: Week 3 --- Build a Custom MCP Server}} --- MCP server wrapping a real external API: at least 2 typed tools, robust error and rate-limit handling, STDIO or remote HTTP, optional OAuth2. \textit{Starter code:} \href{https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week3}{[GitHub]}
 \item \hyperlink{asg-UVA-7}{\textbf{UVA: Topic 7: MCP + A2A}} --- MCP client for AI2 Asta tools; A2A agents, registry and trivia tournament over ngrok. \textit{Starter code:} \href{https://www.cs.virginia.edu/\%7Ermw7my/Courses/AgenticAISpring2026/Topic7MCP/mcp.html}{[cs.virginia.edu]}
 \item \hyperlink{asg-MANN-3}{\textbf{Mannheim: Exercise: Agent Programming with LangChain + MCP}} --- Tool-using agents with LangChain and MCP (course page title: Agent Programming using LangChain). \textit{Starter code:} \href{https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Teaching/Large_Language_Models_and_Agents/FSS2026/IE685_LA_EX_Agent_Programming_LangChain_MCP.ipynb.zip}{[notebook zip]}
 \item Supplement: \hyperref[sup-barkley]{Barkley local agent demos}. Start with \texttt{EmeritusMCP}: add a second tool to the server and watch the agent discover it.
@@ -889,7 +888,7 @@ Multiple agents can parallelize work, isolate context (sub-agents with fresh win
 \item \hyperlink{lec-NEU-12}{Northeastern~12 \emph{Multi-Agent Orchestration I}}--\hyperlink{lec-NEU-14}{Northeastern~14} --- Three sessions: failure modes and handoffs, role-based MAS, the LangGraph runtime and agent swarms.
 \item \hyperlink{lec-CMU-18}{CMU~18 \emph{Interaction 1: Multi-Agent Interaction}} --- Multi-agent interaction (guest lecture).
 \item \hyperlink{lec-UW-19}{UW-Madison~19 \emph{Multi-agent systems I}} and \hyperlink{lec-UW-20}{UW-Madison~20 \emph{Multi-agent systems II}} --- Generative Agents/CAMEL, then AutoGen and the scaling science of agent systems.
-\item \hyperlink{lec-CU-14}{CU Boulder Spring~14 \emph{AutoGen \& MetaGPT (students)}} and \hyperlink{lec-CU-15}{CU Boulder Spring~15 \emph{Multiagent debate \& Agentless (students)}} --- AutoGen/MetaGPT, then debate and Agentless.
+\item \hyperlink{lec-CUF26-13}{CU Boulder Fall~13 \emph{AutoGen and MetaGPT}} and \hyperlink{lec-CUF26-14}{CU Boulder Fall~14 \emph{Multi-agent debate and Agentless}} --- AutoGen/MetaGPT, then debate and Agentless.
 \item \hyperlink{lec-UCHI-3}{UChicago~3 \emph{LLMs Prompted for Multi-Agent Simulation}} --- Prompted multi-agent social simulation (notebook with AutoGen and Concordia).
 \item Supplements: \hyperref[sup-barkley]{Barkley local agent demos}, \hyperref[sup-cadsmith]{CADSmith} --- One subagent with its own context and a briefing; then a five-role pipeline checked by a geometry kernel.
 \item \hyperlink{lec-S329Z-8}{Stanford 329Z~8 \emph{Multi-Agent Systems (Michael Ryan)}} --- Multi-agent systems, including the A2A protocol.
@@ -924,8 +923,8 @@ Multiple agents can parallelize work, isolate context (sub-agents with fresh win
 \hyperlink{course-UW}{UW-Madison} & 22 & \hyperlink{lec-UW-22}{Memory \& other topics II} & -- & \hyperlink{mod-MEM}{\tg{MEM}} \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-EVAL}{\tg{EVAL}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 4 & \hyperlink{lec-CU-4}{Refactoring agents (students)} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-EVAL}{\tg{EVAL}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 5 & \hyperlink{lec-CU-5}{MM-Assist \& MANTRA (Dig)} & \href{https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/pdfs/W3_L2_MM-Mantra.pdf}{[PDF]} & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-MULTI}{\tg{MULTI}}\\
-\hyperlink{course-CU}{CU Boulder Spring} & 14 & $\star$\,\hyperlink{lec-CU-14}{AutoGen \& MetaGPT (students)} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
-\hyperlink{course-CU}{CU Boulder Spring} & 15 & $\star$\,\hyperlink{lec-CU-15}{Multiagent debate \& Agentless (students)} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-CODE}{\tg{CODE}}\\
+\hyperlink{course-CU}{CU Boulder Spring} & 14 & \hyperlink{lec-CU-14}{AutoGen \& MetaGPT (students)} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
+\hyperlink{course-CU}{CU Boulder Spring} & 15 & \hyperlink{lec-CU-15}{Multiagent debate \& Agentless (students)} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-CODE}{\tg{CODE}}\\
 \hyperlink{course-UCHI}{UChicago} & 3 & $\star$\,\hyperlink{lec-UCHI-3}{LLMs Prompted for Multi-Agent Simulation} & \href{https://github.com/KnowledgeLab/AI-Agents-for-Social-Science-and-Society-2026/blob/main/Tutorials-Homework_Notebooks/Week_3.ipynb}{[GitHub]} \href{https://www.youtube.com/watch?v=NDYvctjqx9k}{[video]} & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-MEM}{\tg{MEM}} \hyperlink{mod-APP}{\tg{APP}}\\
 \hyperlink{course-UCHI}{UChicago} & 7 & \hyperlink{lec-UCHI-7}{Reinforcement Learning to Optimize AI Agents and Institutions} & \href{https://github.com/KnowledgeLab/AI-Agents-for-Social-Science-and-Society-2026/blob/main/Tutorials-Homework_Notebooks/Week_7_RL.ipynb}{[GitHub]} & \hyperlink{mod-TRAIN}{\tg{TRAIN}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-MULTI}{\tg{MULTI}}\\
 \hyperlink{course-BRKAG}{Berkeley '25} & 7 & \hyperlink{lec-BRKAG-7}{Multi-Agent AI} & \href{https://rdi.berkeley.edu/agentic-ai/slides/multiagent_berkeley_2025.pptx.pdf}{[slides]} \href{https://www.youtube.com/watch?v=SrLcGdVOb9w}{[video]} & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-RSN}{\tg{RSN}}\\
@@ -935,8 +934,8 @@ Multiple agents can parallelize work, isolate context (sub-agents with fresh win
 \hyperlink{course-CMU880}{CMU 24-880} & 7 & \hyperlink{lec-CMU880-7}{Agent Architectures (2): Autogen, CrewAI, MCP, LangChain} & -- & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-MULTI}{\tg{MULTI}}\\
 \hyperlink{course-CMU880}{CMU 24-880} & 17 & \hyperlink{lec-CMU880-17}{Agentic Alloy Discovery} & -- & \hyperlink{mod-APP}{\tg{APP}} \hyperlink{mod-MULTI}{\tg{MULTI}}\\
 \hyperlink{course-CMU880}{CMU 24-880} & 22 & \hyperlink{lec-CMU880-22}{AI Agents for Material Discovery} & -- & \hyperlink{mod-APP}{\tg{APP}} \hyperlink{mod-MULTI}{\tg{MULTI}}\\
-\hyperlink{course-CUF26}{CU Boulder Fall} & 13 & \hyperlink{lec-CUF26-13}{AutoGen and MetaGPT} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
-\hyperlink{course-CUF26}{CU Boulder Fall} & 14 & \hyperlink{lec-CUF26-14}{Multi-agent debate and Agentless} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-CODE}{\tg{CODE}}\\
+\hyperlink{course-CUF26}{CU Boulder Fall} & 13 & $\star$\,\hyperlink{lec-CUF26-13}{AutoGen and MetaGPT} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
+\hyperlink{course-CUF26}{CU Boulder Fall} & 14 & $\star$\,\hyperlink{lec-CUF26-14}{Multi-agent debate and Agentless} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-CODE}{\tg{CODE}}\\
 \hyperlink{course-CUF26}{CU Boulder Fall} & 25 & \hyperlink{lec-CUF26-25}{Class summary and insights} & \href{https://danny.cs.colorado.edu/courses/csci7000-009_F26/pdfs/W14_L1_ClassSummary.pdf}{[slides; read]} & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-EVAL}{\tg{EVAL}} \hyperlink{mod-SAFE}{\tg{SAFE}}\\
 \hyperlink{course-GSU}{Georgia State} & 6 & \hyperlink{lec-GSU-6}{MCP \& A2A: The Interoperability Standards} & \href{https://xinyufu.org/cis4394-agentic-ai/week6/index.html}{[lesson site]} \href{https://xinyufu.org/cis4394-agentic-ai/week6/exercises.html}{[design exercises and read...]} & \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-SAFE}{\tg{SAFE}}\\
 \hyperlink{course-GSU}{Georgia State} & 9 & \hyperlink{lec-GSU-9}{Multi-Agent Systems} & \href{https://xinyufu.org/cis4394-agentic-ai/week9/index.html}{[lesson site]} \href{https://xinyufu.org/cis4394-agentic-ai/week9/local.html}{[chat-app/router lab]} \href{https://xinyufu.org/cis4394-agentic-ai/week9/exercises.html}{[readings]} & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-DEPLOY}{\tg{DEPLOY}} \hyperlink{mod-EVAL}{\tg{EVAL}}\\
@@ -985,7 +984,7 @@ Coding suits agents well, because the environment provides dense, verifiable fee
 \item \hyperlink{lec-CMU-6}{CMU~6 \emph{Domains 1: Coding Agents}} --- Agents for coding and software development (slides + video).
 \item \hyperlink{lec-STAN26-1}{Stanford '26~1 \emph{Course intro + build Claude Code in 200 lines}} and \hyperlink{lec-STAN26-2}{Stanford '26~2 \emph{How SOTA coding agents are designed: deep dive into system prompts}} --- Build a mini Claude Code, then a deep dive into production system prompts.
 \item \hyperlink{lec-UW-5}{UW-Madison~5 \emph{Coding agents I}} and \hyperlink{lec-UW-6}{UW-Madison~6 \emph{Coding agents II}} --- SWE-bench, SWE-agent, OpenHands, BaxBench.
-\item \hyperlink{lec-CU-13}{CU Boulder Spring~13 \emph{SWE-agent \& AutoCodeRover (students)}} --- SWE-agent and AutoCodeRover (agent--computer interfaces, repository repair).
+\item \hyperlink{lec-CUF26-12}{CU Boulder Fall~12 \emph{SWE-agent and AutoCodeRover}} --- SWE-agent and AutoCodeRover (agent--computer interfaces, repository repair).
 \item \hyperlink{lec-JHU-7}{JHU~7 \emph{Iterative Refinement and Agentic Framework}} and \hyperlink{lec-JHU-10}{JHU~10 \emph{Agentic Frameworks: Selected Topics}} --- Iterative refinement and agentic frameworks for code (slides).
 \item \hyperlink{lec-HARV-2}{Harvard~2 \emph{Agents use I: How Claude Code Works}} and \hyperlink{lec-HARV-4}{Harvard~4 \emph{Agents design I: context management and tool design}} --- How Claude Code works, then the design space of search, edit and shell tools and of context management (slides).
 \item \hyperlink{lec-HARV-16}{Harvard~16 \emph{Assignments feedback and agent pitfalls, GPU programming (cont.)}} --- What students' agents actually did: why the agent reached for Bash over its native tools, and ten pitfalls of working with a coding agent (slides).
@@ -1049,7 +1048,7 @@ Coding suits agents well, because the environment provides dense, verifiable fee
 \hyperlink{course-CU}{CU Boulder Spring} & 3 & \hyperlink{lec-CU-3}{Agentic SE roadmap (Dig)} & \href{https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/pdfs/W2_L2_Roadmap.pdf}{[PDF]} & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 4 & \hyperlink{lec-CU-4}{Refactoring agents (students)} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-EVAL}{\tg{EVAL}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 5 & \hyperlink{lec-CU-5}{MM-Assist \& MANTRA (Dig)} & \href{https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/pdfs/W3_L2_MM-Mantra.pdf}{[PDF]} & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-MULTI}{\tg{MULTI}}\\
-\hyperlink{course-CU}{CU Boulder Spring} & 13 & $\star$\,\hyperlink{lec-CU-13}{SWE-agent \& AutoCodeRover (students)} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
+\hyperlink{course-CU}{CU Boulder Spring} & 13 & \hyperlink{lec-CU-13}{SWE-agent \& AutoCodeRover (students)} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 15 & \hyperlink{lec-CU-15}{Multiagent debate \& Agentless (students)} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-CODE}{\tg{CODE}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 16 & \hyperlink{lec-CU-16}{LangGraph tutorial \& OpenHands} & -- & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-CODE}{\tg{CODE}}\\
 \hyperlink{course-CU}{CU Boulder Spring} & 18 & \hyperlink{lec-CU-18}{RefAgent \& Agentic Skills (students)} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-TOOL}{\tg{TOOL}}\\
@@ -1067,7 +1066,7 @@ Coding suits agents well, because the environment provides dense, verifiable fee
 \hyperlink{course-CUF26}{CU Boulder Fall} & 3 & \hyperlink{lec-CUF26-3}{Surveys of autonomous agents and software-engineering agents} & -- & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-CODE}{\tg{CODE}}\\
 \hyperlink{course-CUF26}{CU Boulder Fall} & 4 & \hyperlink{lec-CUF26-4}{Agentic software-engineering roadmap} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
 \hyperlink{course-CUF26}{CU Boulder Fall} & 11 & \hyperlink{lec-CUF26-11}{LangGraph walkthrough and OpenHands} & -- & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-CODE}{\tg{CODE}}\\
-\hyperlink{course-CUF26}{CU Boulder Fall} & 12 & \hyperlink{lec-CUF26-12}{SWE-agent and AutoCodeRover} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
+\hyperlink{course-CUF26}{CU Boulder Fall} & 12 & $\star$\,\hyperlink{lec-CUF26-12}{SWE-agent and AutoCodeRover} & -- & \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-ARCH}{\tg{ARCH}}\\
 \hyperlink{course-CUF26}{CU Boulder Fall} & 14 & \hyperlink{lec-CUF26-14}{Multi-agent debate and Agentless} & -- & \hyperlink{mod-MULTI}{\tg{MULTI}} \hyperlink{mod-RSN}{\tg{RSN}} \hyperlink{mod-CODE}{\tg{CODE}}\\
 \hyperlink{course-CUF26}{CU Boulder Fall} & 16 & \hyperlink{lec-CUF26-16}{Molecular-dynamics agents and agentic refactoring} & -- & \hyperlink{mod-APP}{\tg{APP}} \hyperlink{mod-CODE}{\tg{CODE}}\\
 \hyperlink{course-CUF26}{CU Boulder Fall} & 19 & \hyperlink{lec-CUF26-19}{Recursive harnesses and coding-benchmark limitations} & -- & \hyperlink{mod-ARCH}{\tg{ARCH}} \hyperlink{mod-CODE}{\tg{CODE}} \hyperlink{mod-EVAL}{\tg{EVAL}}\\
@@ -1165,7 +1164,7 @@ Evaluation separates agent engineering from demo-building.
 \item \textbf{Verifiers.} Deterministic tests where possible (SWE-bench, Harbor tasks with reference solutions and \emph{mutants} in CMU A2). LLM-as-judge where not, \emph{validated against human labels} (CMU A2 scores judges by MCC). Outcome checks ignore the steps, so an agent can pass by gaming the checker, for example by adding many items to a shopping cart; also check that it respected the task's constraints (Koh, CMU lecture~7). Keep answers out of reach: lecturers report agents reading Git history left in a coding benchmark, writing code to fit tests they could see or editing the tests, and retrieving benchmark answers from the web (Neubig, CMU lecture~11; Diyi Yang, Stanford 329Z lecture~1; Asai, CMU lecture~10).
 \item \textbf{Statistics and cost.} Agents are stochastic: report results over repeated runs (JHU A2) and say which statistic you mean: pass@k asks whether any of $k$ attempts succeeds, while pass$^k$, used with $\tau$-bench, asks whether all $k$ do (Neubig, CMU lecture~6; Diyi Yang, Stanford 329Z lecture~4; Bavor, Berkeley '25 lecture~10). Add confidence intervals and dollars per task. \emph{AI Agents That Matter} criticizes leaderboards that ignore cost and overfitting.
 \item \textbf{Error analysis.} A failure taxonomy (Buffalo Lab~4; CMU A2's four error families) turns logs into engineering decisions.
-\item \textbf{Benchmarks:} SWE-bench, $\tau$-bench, AgentBench, WebArena, AgentDojo (security), BrowseComp and DeepResearch Bench (research agents), and METR's time-horizon measurements.
+\item \textbf{Benchmarks:} SWE-bench (OpenAI stopped reporting SWE-bench Verified scores, citing contamination and, in its audit of hard problems, tests that rejected correct fixes; it recommends SWE-bench Pro: \href{https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/}{OpenAI, February 2026}), $\tau$-bench, AgentBench, WebArena, AgentDojo (security), BrowseComp and DeepResearch Bench (research agents), and METR's time-horizon measurements.
 \end{itemize}
 \section{Curated learning sequence}
 \begin{enumerate}
@@ -1744,6 +1743,7 @@ Level & Undergrad/grad\\
 Archetype & Coding-agent practice (practitioner)\\
 Public materials & Slides: Most lectures (Google Slides); video: none; code: 8 weekly assignments (branch fall2025)\\
 Best for & Slide decks on prompting, building a coding agent, MCP servers, AI testing/security, code review, SRE.\\
+Status & Superseded by Stanford '26, the Fall 2026 run (checked December 22, 2026). Kept for what the newer run lacks: the same app built in three stacks (Week 8), Semgrep remediation (Week 6), and the incident-response and on-call lectures.\\
 \bottomrule\end{tabularx}}
 
 The previous offering of CS146S. Its value here is that nearly every lecture has a public slide deck, and the eight assignments (prompting playground, AI-IDE workflow, custom MCP server, Claude Code automations, Warp, Semgrep, Graphite review, multi-stack build) live on the \texttt{fall2025} branch of the assignments repository.
@@ -1852,6 +1852,7 @@ Level & Prereq CS224N/U/V or CS336, or NLP background\\
 Archetype & Engineering discipline (build from scratch, then frameworks; eval-first)\\
 Public materials & Slides: L1--13, L15 and L17--19; video: L1--19 (YouTube); code: HW1, HW2, framework notebook (MIT)\\
 Best for & A harness built with no framework, then authoring and validating a benchmark task.\\
+Status & Current, with a dated detail (checked December 22, 2026): the October 2026 MCP lecture assigns the 2025-06-18 specification, which predates the 2026-07-28 revision.\\
 \bottomrule\end{tabularx}}
 
 Teaches how to engineer agentic systems along the whole range from simple LLM pipelines to compound systems (models, retrievers, tools, optimizers) to autonomous agents: choosing and decomposing problems, selecting components, curating data, building evaluations and reasoning about trade-offs.
@@ -1955,6 +1956,7 @@ Level & Graduate systems course; CS61 plus a graduate systems course\\
 Archetype & Agent systems and serving (use, build, optimize, serve)\\
 Public materials & Slides: Part I instructor lectures; Part II Oct 19, 21, Nov 4, 11, 30, Dec 2; video: none (not recorded); code: A2--A5 starter archives (no license); A5 handout, briefing slides and leaderboard public\\
 Best for & Treating an agent as a system to measure: harness design, evaluation, and cost per solved task, then the serving stack underneath.\\
+Status & Current, with dated details (checked December 22, 2026): the former starter repository returned 404 in October 2026; use the starter archives linked from the assignment 2 and 3 handouts.\\
 \bottomrule\end{tabularx}}
 
 Follows one agentic system from the agent loop down through the serving stack.
@@ -2046,6 +2048,7 @@ Level & Graduate workshop; Python\\
 Archetype & Hands-on lab workshop (small/open models)\\
 Public materials & Slides: PPTX per topic; video: no public class recording found; Topic 15 links a paper video, and the calendar links two generated paper podcasts; code: Starter scripts per topic\\
 Best for & The richest set of runnable lab exercises: local LLMs, LangGraph, tools, RAG, VLMs, MCP/A2A, Tinker fine-tuning.\\
+Status & Current, with dated details (checked December 22, 2026): the MCP lesson predates the 2026-07-28 revision; the Topic 4 lab (lecture 7) uses LangGraph's create\_react\_agent, now deprecated; GPT-4o mini, used in the labs, is due to shut down in January 2027; the Tinker installation link and the MIRAGE slide deck returned 404 on November 24, 2026 (the Tinker quickstart and the MIRAGE paper are still available).\\
 \bottomrule\end{tabularx}}
 
 A workshop where most of the programming happens in class.
@@ -2189,6 +2192,7 @@ Level & Graduate seminar; competent SE assumed\\
 Archetype & Research seminar (agentic software engineering)\\
 Public materials & Slides: 4 instructor decks; video: none; code: none\\
 Best for & Research reading on agentic software engineering: refactoring agents, SWE-agent, skills, memory, MCP design choices.\\
+Status & Superseded by CU Boulder Fall, the Fall 2026 run (checked December 22, 2026). Kept for readings the fall run dropped: MM-Assist, MANTRA, MemSkill and the MCP design study.\\
 \bottomrule\end{tabularx}}
 
 A seminar with two papers per meeting.
@@ -2232,6 +2236,7 @@ Level & Master's; Python + basic ML\\
 Archetype & Applied master's course + team project\\
 Public materials & Slides: 8 PDF decks; video: none; code: 5 exercise notebooks (zip)\\
 Best for & Compact slide decks from LLM basics to context engineering, plus nine well-specified team-project briefs.\\
+Status & Current, with a dated detail (checked December 22, 2026): the SmartPlay benchmark suggested for the gaming project was archived in July 2026. A Spring 2027 run is announced.\\
 \bottomrule\end{tabularx}}
 
 A short lecture block (introduction, post-training, prompting, agents and tool use with MCP, RAG, context engineering with deep agents, safety), each with an exercise notebook, followed by a team project.
@@ -2276,6 +2281,7 @@ Level & Grad / advanced undergrad (computational social science)\\
 Archetype & Applied: agents as research instruments\\
 Public materials & Slides: none; video: three public James Evans recordings: one matches Week 3, one probably matches Week 8, and one has no confirmed week; code: 9 weekly notebooks\\
 Best for & Agents as simulated subjects and research assistants; notebooks on multi-agent simulation, LoRA, RL, steering and red-teaming.\\
+Status & Current, with a dated detail (checked December 22, 2026): the week 5 MCP exercise predates the 2026-07-28 revision.\\
 \bottomrule\end{tabularx}}
 
 Treats LLM agents as tools for social science: simulated subjects and ``digital doubles'', research assistants and automated scientists.
@@ -2318,6 +2324,7 @@ Level & Graduate; CS224N or CS229S\\
 Archetype & Research course (self-improvement levers) + homeworks\\
 Public materials & Slides: none linked; video: 9 recordings (Stanford Online); code: HW1--HW3 public repos (HW1 MIT, HW3 Apache-2.0)\\
 Best for & The clearest path through test-time compute, verifiers, RL and open-ended self-improvement, with three public homeworks.\\
+Status & Archived (checked December 22, 2026): the homeworks no longer run as written. All three use Together models that have since been removed from its serverless service, and HW3 also needs Google Custom Search, which is closed to new customers. Kept for its lectures and experiment designs; left out of the learning tracks.\\
 \bottomrule\end{tabularx}}
 
 Asks how an agent improves through interaction with itself and its environment, and takes the levers in order: repeated sampling and test-time compute, verifiers and process reward models, learning from tool and execution feedback, planning and tree search, and train-time RL (STaR, GRPO, DAPO).
@@ -2399,6 +2406,7 @@ Level & Upper-division undergraduate and graduate\\
 Archetype & Guest-lecture series + Lean labs (also a MOOC)\\
 Public materials & Slides: All 12 lectures; video: All 12 lectures; code: 2 Lean labs in a public Drive folder (no license)\\
 Best for & Research talks on reasoning, post-training, coding and web agents and formal math, plus a compiler-verified agent lab.\\
+Status & Archived (checked December 22, 2026): Lab 2, as recorded in its research table, uses o3-mini, retired in October 2026, and GPT-4o, due to shut down in January 2027. Kept for its lectures and the verify-and-retry lab design; left out of the learning tracks.\\
 \bottomrule\end{tabularx}}
 
 Picks up where Berkeley's Fall 2024 LLM Agents course left off: inference-time reasoning, iterative preference optimization and open post-training recipes (Tulu~3), language-agent memory and planning, coding agents and vulnerability detection, and multimodal web and computer-use agents.
@@ -2433,15 +2441,16 @@ Term & Fall 2025\\
 Website & \href{https://web.stanford.edu/class/cs329t/syllabus.html}{https://web.stanford.edu/class/cs329t/syllabus.html}\\
 Level & Graduate; CS229 + deep learning\\
 Archetype & Project course on agent evaluation\\
-Public materials & Slides: 11 decks (10 sessions); video: none (not recorded); code: HW1 handout PDF; starter branch 404\\
+Public materials & Slides: 11 decks (10 sessions); video: none (not recorded); code: HW1 handout PDF; starter branch returned 404 in October 2026 and remained inaccessible on December 17\\
 Best for & Evaluation-first agent building: Goal-Plan-Action evaluation, LLM judges, MCP tool descriptions, GEPA and red-teaming.\\
+Status & Archived (checked December 22, 2026): last offered in Autumn 2025, and the notebook branch its homework assigns returned 404 when first checked in October 2026 and was still inaccessible on December 17 (a version on the TruLens main branch differs from the handout). Kept for its Goal-Plan-Action evaluation method; left out of the learning tracks.\\
 \bottomrule\end{tabularx}}
 
 A project course on building agentic applications and then evaluating them so they can be improved step by step.
 After LLM background, prompting and RAG, it introduces its main evaluation idea, checking whether an agent's goals, plans and actions line up (\emph{Agent GPA}).
 Guest talks cover systematic agent evaluation and refining LLM judges, MCP and writing tool descriptions, data curation and RL for agents, GEPA, and agent security.
 The one homework traces a LangGraph multi-agent research system in TruLens, has you label its failure modes by hand, and compares your labels with an LLM judge's.
-The starter branch linked from the handout no longer exists; an updated version of the notebook is on the TruLens main branch.
+The starter branch linked from the handout returned 404 in October 2026 and was still inaccessible on December 17; a version of the notebook on the TruLens main branch differs from the handout.
 \section{Lectures}
 {\scriptsize\setlength{\tabcolsep}{2.5pt}\begin{longtable}{P{0.45cm} P{2.9cm} P{4.0cm} P{3.9cm} P{3.5cm} P{1.5cm}}
 \toprule \# & Title & Key topics & Readings & Materials & Tags\\ \midrule\endhead
@@ -2706,7 +2715,7 @@ These non-course resources are referenced throughout the modules.
 \section{Model Context Protocol docs (version 2026-07-28)}\label{sup-mcp}
 {\small \href{https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro}{https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro} \quad \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-ARCH}{\tg{ARCH}}}\par
 MCP is the open standard for connecting an AI application (the \emph{host}) to external context and tools. The host creates one \emph{client} per \emph{server}. Servers expose \emph{tools} (callable functions with JSON-Schema inputs), \emph{resources} (contextual data) and \emph{prompts} (templates), over \emph{stdio} for local servers or \emph{Streamable HTTP} for remote ones, with OAuth recommended.
-\textbf{Version caveat:} the 2026-07-28 revision makes the protocol stateless. Every request carries its version and capabilities in \texttt{\_meta}, servers must support a new \texttt{server/discover} method that replaces the old initialize handshake (clients may call it, but can also send requests without it), change notifications move to an opt-in \texttt{subscriptions/listen} stream, and \emph{sampling} and \emph{logging} are deprecated. Course material written before mid-2026 (including several lectures in this guide) teaches the older stateful handshake. The concepts still carry over, but check the current docs before you write code.
+\textbf{Version caveat:} the 2026-07-28 revision makes the protocol stateless. Every request carries its version and capabilities in \texttt{\_meta}, servers must support a new \texttt{server/discover} method that replaces the old initialize handshake (clients may call it, but can also send requests without it), change notifications move to an opt-in \texttt{subscriptions/listen} stream, and \emph{sampling} and \emph{logging} are deprecated. Some course material in this guide teaches the older initialize handshake without per-request metadata; check each example for that, whatever its date (one October 2026 lecture still assigns the 2025-06-18 specification). The concepts still carry over, but check the current docs before you write code.
 \section{Anthropic Engineering: Code execution with MCP}\label{sup-codeexec}
 {\small \href{https://www.anthropic.com/engineering/code-execution-with-mcp}{https://www.anthropic.com/engineering/code-execution-with-mcp} \quad \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-MEM}{\tg{MEM}} \hyperlink{mod-DEPLOY}{\tg{DEPLOY}}}\par
 Argues that agents connected to many MCP servers should call tools \emph{through code} instead of through direct tool calls. Each server is exposed as a file tree of small code APIs. The agent reads only the definitions it needs (progressive disclosure) and writes a script that runs in a sandbox, so intermediate data never passes through the context window. In the worked example, context drops from about 150{,}000 to 2{,}000 tokens. The cost is running a secure sandbox. This ties tool use to context engineering and to Skills, and CU Boulder assigns a paper that studies the same design choice (\hyperlink{lec-CU-24}{CU Boulder Spring~24}).
@@ -2715,7 +2724,7 @@ Argues that agents connected to many MCP servers should call tools \emph{through
 An MIT-licensed, self-hosted, always-on personal assistant. A single \emph{gateway} process owns sessions, routing and \emph{channels} (Discord, Signal, Slack, WhatsApp, \ldots). Agents get tools, cron jobs, hooks, webhooks and on-demand skills from the ClawHub registry. It is a useful reference architecture for long-running, multi-channel agents and a cautionary case study: CMU's safety lecture cites an OpenClaw incident report (\hyperlink{lec-CMU-13}{CMU~13}), and UVA discusses the OpenClaw family in its personal-agents lecture (\hyperlink{lec-UVA-18}{UVA~18}). \emph{Catalogued only.} Under your install policy, vet it before installing anything.
 \section{Berkeley BAIR: TinyAgent, Function Calling at the Edge}\label{sup-tinyagent}
 {\small \href{https://bair.berkeley.edu/blog/2024/05/29/tiny-agent/}{https://bair.berkeley.edu/blog/2024/05/29/tiny-agent/} \quad \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-TRAIN}{\tg{TRAIN}} \hyperlink{mod-DEPLOY}{\tg{DEPLOY}}}\par
-A case study in specializing a \emph{small} model for agentic tool use. GPT-4-Turbo generates synthetic function-calling plans, which are validated programmatically. A 1.1B or 7B model is LoRA-fine-tuned to emit LLMCompiler-style DAG plans over 16 macOS tools. A small DeBERTa classifier replaces embedding retrieval for tool selection, roughly halving the prompt. The model is then quantized to 4-bit for llama.cpp. The 1.1B model (80.4\%) beats GPT-4-Turbo (79.1\%) on this fixed toolset while running locally.
+A case study in specializing a \emph{small} model for agentic tool use. GPT-4-Turbo (in 2024; that model has since been retired) generates synthetic function-calling plans, which are validated programmatically. A 1.1B or 7B model is LoRA-fine-tuned to emit LLMCompiler-style DAG plans over 16 macOS tools. A small DeBERTa classifier replaces embedding retrieval for tool selection, roughly halving the prompt. The model is then quantized to 4-bit for llama.cpp. The 1.1B model (80.4\%) beats GPT-4-Turbo (79.1\%) on this fixed toolset while running locally.
 Code: \href{https://github.com/SqueezeAILab/TinyAgent}{SqueezeAILab/TinyAgent} (MIT). Read it after \hyperlink{mod-TOOL}{Module~3 (Tool Use and Function Calling)} and the SFT lecture in \hyperlink{mod-TRAIN}{Module~11 (Training and Optimizing Agents)}.
 \section{MIT 6.566 guest lecture: AI Agent Security (Anish Athalye, April 2026)}\label{sup-agentsec}
 {\small \href{https://github.com/anishathalye/ai-agent-security-lecture}{https://github.com/anishathalye/ai-agent-security-lecture} \quad \hyperlink{mod-SAFE}{\tg{SAFE}} \hyperlink{mod-TOOL}{\tg{TOOL}} \hyperlink{mod-ARCH}{\tg{ARCH}}}\par

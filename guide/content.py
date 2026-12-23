@@ -40,6 +40,7 @@ The November~24 schedule links slides for lectures 1--15 and 17--22. By December
 The Fall 2026 version focuses on agents. Week~1 builds ``Claude Code in 200 lines'' and dissects production system prompts. Later weeks cover context engineering and MCP, agent skills, CLAUDE.md/AGENTS.md and hooks, agent-ready codebases, agentic code review, security, background agents, and the ``software factory''.
 The assignments are short and practical: dissect a real Claude Code trace, build an OAuth MCP server, and author an Agent Skill."""),
     dict(code="STAN25", short="Stanford '25", file="stanford-cs146s.md", kind="std",
+         status=r"""Superseded by Stanford '26, the Fall 2026 run (checked December 22, 2026). Kept for what the newer run lacks: the same app built in three stacks (Week 8), Semgrep remediation (Week 6), and the incident-response and on-call lectures.""",
          title="CS146S The Modern Software Developer (archive)", inst="Stanford University", term="Fall 2025",
          people="Mihail Eric", url="https://themodernsoftware.dev/fall2025",
          level="Undergrad/grad", archetype="Coding-agent practice (practitioner)",
@@ -61,6 +62,7 @@ The lecture dates come from an authorized translation and may be off by a day, s
 \emph{Create} builds on an existing harness: compaction and prompt caching, agent memory, knowledge bases, multiple model providers, and coordinator-and-thread setups, with a lab on the Codex app-server.
 The final syllabus has 23 lectures, 11 labs and three hackathons. The L23 deck, \emph{What Your Hackathon 1 Sessions Show}, reviews anonymized coding sessions for design decisions, small checked increments, tests and diff review."""),
     dict(code="S329Z", short="Stanford 329Z", file="stanford-cs329z.md", kind="std",
+         status=r"""Current, with a dated detail (checked December 22, 2026): the October 2026 MCP lecture assigns the 2025-06-18 specification, which predates the 2026-07-28 revision.""",
          title="CS 329Z Engineering AI Agents", inst="Stanford University", term="Fall 2026",
          people="Diyi Yang, Michael Ryan, John Yang", url="https://cs329z.stanford.edu/",
          level="Prereq CS224N/U/V or CS336, or NLP background",
@@ -92,6 +94,7 @@ The schedule, session descriptions and DADA4 specification were checked on Decem
          archetype="Agent systems and serving (use, build, optimize, serve)",
          slides="Part I instructor lectures; Part II Oct 19, 21, Nov 4, 11, 30, Dec 2", video="none (not recorded)", codepub="A2--A5 starter archives (no license); A5 handout, briefing slides and leaderboard public",
          best="Treating an agent as a system to measure: harness design, evaluation, and cost per solved task, then the serving stack underneath.",
+         status=r"""Current, with dated details (checked December 22, 2026): the former starter repository returned 404 in October 2026; use the starter archives linked from the assignment 2 and 3 handouts.""",
          overview=r"""Follows one agentic system from the agent loop down through the serving stack.
 Part~I uses a coding agent (Claude Code), then designs one: context management and tool design, multi-agent architecture and communication, memory and reliability, evaluation, and cost and performance. Part~II, from October~19, covers LLM serving: LLM and GPU basics, batching, paging and parallelism, speculative decoding, KV-cache optimization and model architectures, quantization, and systems for agents (routing, scheduling, prefix caching and sandboxes).
 The annotated reading pages and the two reference notes (agent evaluation and benchmarks, cost-effective agents) are worth reading on their own.
@@ -108,6 +111,7 @@ Public decks cover the eight Part~I instructor lectures and Part~II's serving le
          overview=r"""Treats an agent as an engineered system ``not a magic chatbot'': a bounded environment, designed tools, explicit evaluation and safety constraints.
 No slides or code are public. What makes it useful is the lab sequence: a minimal tool-using agent, retrieval and memory, workflow graphs, an evaluation harness, and human-in-the-loop safety boundaries. The capstone spec, a useful bounded agent with an architecture document, an eval suite and a risk assessment, is a good template for your own portfolio project."""),
     dict(code="UVA", short="UVA", file="uva-agentic-ai.md", kind="std",
+         status=r"""Current, with dated details (checked December 22, 2026): the MCP lesson predates the 2026-07-28 revision; the Topic 4 lab (lecture 7) uses LangGraph's create_react_agent, now deprecated; GPT-4o mini, used in the labs, is due to shut down in January 2027; the Tinker installation link and the MIRAGE slide deck returned 404 on November 24, 2026 (the Tinker quickstart and the MIRAGE paper are still available).""",
          title="CS 6501 Workshop on Building AI Agents", inst="University of Virginia", term="Spring 2026",
          people="Henry Kautz", url="https://www.cs.virginia.edu/~rmw7my/Courses/AgenticAISpring2026/agenticAI.html",
          level="Graduate workshop; Python", archetype="Hands-on lab workshop (small/open models)",
@@ -139,6 +143,7 @@ The assignments are the main attraction: an enumerative synthesizer with an LLM 
 The second half covers formal verification, security, HPC, neurosymbolic programming and six student-led paper sessions in which two students defend and attack each paper.
 The course's readings page is organised by topic, not by lecture, so the readings in its lecture table are topical matches rather than assigned readings."""),
     dict(code="CU", short="CU Boulder Spring", file="colorado-csci7000.md", kind="std",
+         status=r"""Superseded by CU Boulder Fall, the Fall 2026 run (checked December 22, 2026). Kept for readings the fall run dropped: MM-Assist, MANTRA, MemSkill and the MCP design study.""",
          title="CSCI 7000-005 Building AI Agents", inst="University of Colorado Boulder", term="Spring 2026",
          people="Danny Dig", url="https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/index.html",
          level="Graduate seminar; competent SE assumed", archetype="Research seminar (agentic software engineering)",
@@ -148,6 +153,7 @@ The course's readings page is organised by topic, not by lecture, so the reading
 Its reading list leans toward agentic software engineering, from agent surveys and an agentic-SE roadmap through refactoring agents and the classic patterns (ReAct, Reflexion, Toolformer, Gorilla, PAL, AutoGen, MetaGPT, debate) to 2025--2026 work on skills, memory, safety, coding-agent configuration and MCP design.
 The ``tool experience report'' (run a paper's tool on your own case and critique it) is a good habit to borrow."""),
     dict(code="MANN", short="Mannheim", file="mannheim-ie685.md", kind="std",
+         status=r"""Current, with a dated detail (checked December 22, 2026): the SmartPlay benchmark suggested for the gaming project was archived in July 2026. A Spring 2027 run is announced.""",
          title="IE 685/686 Large Language Models and Agents", inst="Universit\\\"at Mannheim (DWS)", term="Spring 2026",
          people="Ralph Peeters, Christian Bizer, Aaron Steiner",
          url="https://www.uni-mannheim.de/dws/teaching/course-details/courses-for-master-candidates/ie-685-large-language-models-and-agents/",
@@ -157,6 +163,7 @@ The ``tool experience report'' (run a paper's tool on your own case and critique
          overview=r"""A short lecture block (introduction, post-training, prompting, agents and tool use with MCP, RAG, context engineering with deep agents, safety), each with an exercise notebook, followed by a team project.
 The nine project briefs (multi-agent gaming, QA agents, job hunting, a shopping assistant, a tutor, a personal assistant, news-reading personas, Wikipedia generation, skill mining) are ready-made portfolio ideas, and each comes with suggested benchmarks."""),
     dict(code="UCHI", short="UChicago", file="uchicago-ai-agents-social-science.md", kind="std",
+         status=r"""Current, with a dated detail (checked December 22, 2026): the week 5 MCP exercise predates the 2026-07-28 revision.""",
          title="AI Agents for Social Science and Society", inst="University of Chicago (KnowledgeLab)", term="Winter 2026",
          people="James A. Evans",
          url="https://github.com/KnowledgeLab/AI-Agents-for-Social-Science-and-Society-2026",
@@ -167,6 +174,7 @@ The nine project briefs (multi-agent gaming, QA agents, job hunting, a shopping 
 Agent-engineering content is concentrated in week~3 (prompted multi-agent simulation with AutoGen and Concordia, RAG) and week~5 (LoRA fine-tuning, benchmarking, tools and MCP). Other weeks cover deep-learning foundations, causal designs, interpretability and steering, RL, multimodal agents, and alignment.
 Two notebooks (weeks 6 and 8) were too large to inspect."""),
     dict(code="S329A", short="Stanford 329A", file="stanford-cs329a.md", kind="std",
+         status=r"""Archived (checked December 22, 2026): the homeworks no longer run as written. All three use Together models that have since been removed from its serverless service, and HW3 also needs Google Custom Search, which is closed to new customers. Kept for its lectures and experiment designs; left out of the learning tracks.""",
          title="CS329A Self-Improving AI Agents", inst="Stanford University", term="Autumn 2025",
          people="Aakanksha Chowdhery, Azalia Mirhoseini", url="https://cs329a.stanford.edu/",
          level="Graduate; CS224N or CS229S", archetype="Research course (self-improvement levers) + homeworks",
@@ -187,6 +195,7 @@ Recurring themes are post-training for verifiable agentic tasks, agent evaluatio
 The project is the distinctive part. In phase~1 you build a \emph{green} agent, an evaluator that turns a benchmark into tasks, an environment and scoring. In phase~2 you build the agent under test, called \emph{white} in the course and \emph{purple} in the current AgentBeats competition.
 The same lectures ran as a MOOC at agenticai-learning.org/f25."""),
     dict(code="BRKADV", short="Berkeley Adv.", file="berkeley-advanced-llm-agents-sp25.md", kind="std",
+         status=r"""Archived (checked December 22, 2026): Lab 2, as recorded in its research table, uses o3-mini, retired in October 2026, and GPT-4o, due to shut down in January 2027. Kept for its lectures and the verify-and-retry lab design; left out of the learning tracks.""",
          title="CS294/194-280 Advanced Large Language Model Agents", inst="UC Berkeley (RDI)", term="Spring 2025",
          people="Dawn Song, Xinyun Chen, Kaiyu Yang", url="https://rdi.berkeley.edu/adv-llm-agents/sp25",
          level="Upper-division undergraduate and graduate", archetype="Guest-lecture series + Lean labs (also a MOOC)",
@@ -196,16 +205,17 @@ The same lectures ran as a MOOC at agenticai-learning.org/f25."""),
 A four-lecture block on formal mathematics (AlphaProof, autoformalization, theorem proving, abstraction discovery) is followed by a closing lecture on agent safety and security.
 Lab~2 is the main draw for agent builders: a verify-and-retry agent loop in which the Lean compiler is the verifier, and grading rejects \texttt{sorry}. Lab~1, writing two Lean~4 problems with formal specifications, is dataset work rather than an agent task."""),
     dict(code="S329T", short="Stanford 329T", file="stanford-cs329t.md", kind="std",
+         status=r"""Archived (checked December 22, 2026): last offered in Autumn 2025, and the notebook branch its homework assigns returned 404 when first checked in October 2026 and was still inaccessible on December 17 (a version on the TruLens main branch differs from the handout). Kept for its Goal-Plan-Action evaluation method; left out of the learning tracks.""",
          title="CS329T Trustworthy ML: Building and Evaluating Agentic Systems", inst="Stanford University", term="Fall 2025",
          people="Anupam Datta, John Mitchell", url="https://web.stanford.edu/class/cs329t/syllabus.html",
          level="Graduate; CS229 + deep learning", archetype="Project course on agent evaluation",
-         slides="11 decks (10 sessions)", video="none (not recorded)", codepub="HW1 handout PDF; starter branch 404",
+         slides="11 decks (10 sessions)", video="none (not recorded)", codepub="HW1 handout PDF; starter branch returned 404 in October 2026 and remained inaccessible on December 17",
          best="Evaluation-first agent building: Goal-Plan-Action evaluation, LLM judges, MCP tool descriptions, GEPA and red-teaming.",
          overview=r"""A project course on building agentic applications and then evaluating them so they can be improved step by step.
 After LLM background, prompting and RAG, it introduces its main evaluation idea, checking whether an agent's goals, plans and actions line up (\emph{Agent GPA}).
 Guest talks cover systematic agent evaluation and refining LLM judges, MCP and writing tool descriptions, data curation and RL for agents, GEPA, and agent security.
 The one homework traces a LangGraph multi-agent research system in TruLens, has you label its failure modes by hand, and compares your labels with an LLM judge's.
-The starter branch linked from the handout no longer exists; an updated version of the notebook is on the TruLens main branch."""),
+The starter branch linked from the handout returned 404 in October 2026 and was still inaccessible on December 17; a version of the notebook on the TruLens main branch differs from the handout."""),
     dict(code="COLUM", short="Columbia", file="columbia-w4995-designing-agents.md", kind="std",
          title="COMS W4995-015 Designing LLM Agents", inst="Columbia University", term="Fall 2026",
          people="Shreya Havaldar", url="https://designing-agents.github.io/",
@@ -262,7 +272,7 @@ SUPPLEMENTS = [
     dict(key="sup-mcp", name="Model Context Protocol docs (version 2026-07-28)",
          url="https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro", tags=["TOOL", "ARCH"],
          body=r"""MCP is the open standard for connecting an AI application (the \emph{host}) to external context and tools. The host creates one \emph{client} per \emph{server}. Servers expose \emph{tools} (callable functions with JSON-Schema inputs), \emph{resources} (contextual data) and \emph{prompts} (templates), over \emph{stdio} for local servers or \emph{Streamable HTTP} for remote ones, with OAuth recommended.
-\textbf{Version caveat:} the 2026-07-28 revision makes the protocol stateless. Every request carries its version and capabilities in \texttt{\_meta}, servers must support a new \texttt{server/discover} method that replaces the old initialize handshake (clients may call it, but can also send requests without it), change notifications move to an opt-in \texttt{subscriptions/listen} stream, and \emph{sampling} and \emph{logging} are deprecated. Course material written before mid-2026 (including several lectures in this guide) teaches the older stateful handshake. The concepts still carry over, but check the current docs before you write code."""),
+\textbf{Version caveat:} the 2026-07-28 revision makes the protocol stateless. Every request carries its version and capabilities in \texttt{\_meta}, servers must support a new \texttt{server/discover} method that replaces the old initialize handshake (clients may call it, but can also send requests without it), change notifications move to an opt-in \texttt{subscriptions/listen} stream, and \emph{sampling} and \emph{logging} are deprecated. Some course material in this guide teaches the older initialize handshake without per-request metadata; check each example for that, whatever its date (one October 2026 lecture still assigns the 2025-06-18 specification). The concepts still carry over, but check the current docs before you write code."""),
     dict(key="sup-codeexec", name="Anthropic Engineering: Code execution with MCP",
          url="https://www.anthropic.com/engineering/code-execution-with-mcp", tags=["TOOL", "MEM", "DEPLOY"],
          body=r"""Argues that agents connected to many MCP servers should call tools \emph{through code} instead of through direct tool calls. Each server is exposed as a file tree of small code APIs. The agent reads only the definitions it needs (progressive disclosure) and writes a script that runs in a sandbox, so intermediate data never passes through the context window. In the worked example, context drops from about 150{,}000 to 2{,}000 tokens. The cost is running a secure sandbox. This ties tool use to context engineering and to Skills, and CU Boulder assigns a paper that studies the same design choice ([[CU:24|short]])."""),
@@ -271,7 +281,7 @@ SUPPLEMENTS = [
          body=r"""An MIT-licensed, self-hosted, always-on personal assistant. A single \emph{gateway} process owns sessions, routing and \emph{channels} (Discord, Signal, Slack, WhatsApp, \ldots). Agents get tools, cron jobs, hooks, webhooks and on-demand skills from the ClawHub registry. It is a useful reference architecture for long-running, multi-channel agents and a cautionary case study: CMU's safety lecture cites an OpenClaw incident report ([[CMU:13|short]]), and UVA discusses the OpenClaw family in its personal-agents lecture ([[UVA:18|short]]). \emph{Catalogued only.} Under your install policy, vet it before installing anything."""),
     dict(key="sup-tinyagent", name="Berkeley BAIR: TinyAgent, Function Calling at the Edge",
          url="https://bair.berkeley.edu/blog/2024/05/29/tiny-agent/", tags=["TOOL", "TRAIN", "DEPLOY"],
-         body=r"""A case study in specializing a \emph{small} model for agentic tool use. GPT-4-Turbo generates synthetic function-calling plans, which are validated programmatically. A 1.1B or 7B model is LoRA-fine-tuned to emit LLMCompiler-style DAG plans over 16 macOS tools. A small DeBERTa classifier replaces embedding retrieval for tool selection, roughly halving the prompt. The model is then quantized to 4-bit for llama.cpp. The 1.1B model (80.4\%) beats GPT-4-Turbo (79.1\%) on this fixed toolset while running locally.
+         body=r"""A case study in specializing a \emph{small} model for agentic tool use. GPT-4-Turbo (in 2024; that model has since been retired) generates synthetic function-calling plans, which are validated programmatically. A 1.1B or 7B model is LoRA-fine-tuned to emit LLMCompiler-style DAG plans over 16 macOS tools. A small DeBERTa classifier replaces embedding retrieval for tool selection, roughly halving the prompt. The model is then quantized to 4-bit for llama.cpp. The 1.1B model (80.4\%) beats GPT-4-Turbo (79.1\%) on this fixed toolset while running locally.
 Code: \href{https://github.com/SqueezeAILab/TinyAgent}{SqueezeAILab/TinyAgent} (MIT). Read it after [[M:TOOL]] and the SFT lecture in [[M:TRAIN]]."""),
     dict(key="sup-agentsec", name="MIT 6.566 guest lecture: AI Agent Security (Anish Athalye, April 2026)",
          url="https://github.com/anishathalye/ai-agent-security-lecture", tags=["SAFE", "TOOL", "ARCH"],
@@ -338,7 +348,7 @@ objectives=["Have a reproducible Python environment, API access and a sandbox to
 concepts=r"""Every course here assumes a small workbench, and setting it up once saves friction later.
 \begin{itemize}
 \item \textbf{Python environment.} CMU and Northeastern use \texttt{uv}; Stanford '25 used Poetry/Conda. Keep one virtual environment per course repository.
-\item \textbf{Models.} You need at least one hosted API key (the courses use OpenAI, Anthropic via Bedrock, Gemini and OpenRouter) and, optionally, a local runtime (Ollama is used by Northeastern, UVA and Stanford '25) for cheap, private experiments with small open models.
+\item \textbf{Models.} Some exercises need a hosted API key (the courses use OpenAI, Anthropic via Bedrock, Gemini and OpenRouter). Others run on a local model with no key, such as Georgia State's local tool-calling and RAG labs. A local runtime (Ollama is used by Northeastern, UVA and Stanford '25) also serves cheap, private experiments with small open models.
 \item \textbf{Sandboxes.} Agents execute code. CMU runs tools in Modal sandboxes. Colab is the zero-install choice for notebooks. Never let an agent you are developing run commands directly on the machine that holds your credentials.
 \item \textbf{Tracing.} Log every model call and tool call from day one (plain JSONL is enough). Every evaluation and debugging lecture assumes you have traces.
 \end{itemize}
@@ -357,11 +367,10 @@ concepts=r"""An agent is only as good as the model in its loop, and most agent b
 \item \textbf{Pre-training} produces a next-token predictor. \textbf{Post-training} (instruction tuning, RLHF/RL) turns it into an assistant that follows \emph{chat templates}: role-tagged messages, and for agents, tool-call and tool-result segments. CMU's tool-use lecture shows how those templates encode function calls.
 \item \textbf{Prompting} is programming in natural language. Few-shot examples, chain-of-thought, self-consistency and explicit output schemas are the basic toolkit. Structured output (JSON or typed objects) is what makes a model's response machine-actionable.
 \item \textbf{Cost and latency} scale with tokens, so an agent's prompt is a budget. Context-window limits and KV-cache pricing return in [[M:MEM]] and [[M:DEPLOY]].
-\item \textbf{Small versus large models.} UVA's first reading argues that small language models are the future of agentic AI, and the TinyAgent supplement shows a 1.1B model beating a frontier model on a narrow toolset.
+\item \textbf{Small versus large models.} UVA's first reading argues that small language models are the future of agentic AI, and the TinyAgent supplement shows a 1.1B model beating GPT-4-Turbo, a 2024 frontier model, on a narrow toolset.
 \end{itemize}""",
 sequence=[("[[NEU:2]]", "Transformers, autoregressive generation, base versus instruction-tuned models (with a local model)."),
           ("[[NEU:3]]", "InstructGPT, CoT, and the LLM API basics notebook."),
-          ("[[STAN25:1]] and [[STAN25:2]]", "How an LLM is made, then power prompting (slides)."),
           ("[[MANN:1]]--[[MANN:3|short]]", "Compact decks on LLM basics, post-training and prompt engineering."),
           ("[[UVA:1]]", "Benchmark Llama-3.2-1B on MMLU across hardware and quantization settings.")],
 readings=["Vaswani et al., \\href{https://arxiv.org/abs/1706.03762}{\\emph{Attention Is All You Need}} (2017)",
@@ -412,9 +421,9 @@ concepts=r"""Tools are how an agent acts. Three layers matter:
 The readings cover several approaches: MRKL, PAL (program-aided reasoning), Toolformer (self-taught API calls) and Gorilla (API retrieval); ``What are tools anyway?'' surveys the field.""",
 sequence=[("[[CMU:2]]", "Tool use end to end: APIs, chat templates, CodeAct, constrained decoding, BFCL (slides + video)."),
           ("[[UVA:5]]", "Lab: manual tool handling with a calculator, the OpenAI tool format, tool forcing."),
-          ("[[UVA:7]]", "ToolNode versus \\texttt{create\\_react\\_agent}, parallel tool dispatch, a 2-hour mini project."),
+          ("[[UVA:7]]", "ToolNode versus \\texttt{create\\_react\\_agent} (deprecated in LangGraph v1; its successor is LangChain's \\texttt{create\\_agent}), parallel tool dispatch, a 2-hour mini project."),
           ("[[NEU:5]]", "ReAct support agent, tools-versus-model design rules, deploy to HF Spaces."),
-          ("[[CU:11]] and [[CU:12]]", "Research reading: Reflexion/Toolformer, then Gorilla/PAL."),
+          ("[[CUF26:8]] and [[CUF26:10]]", "Research reading: ReAct/Reflexion, then Toolformer/Gorilla."),
           ("Supplement: \\hyperref[sup-tinyagent]{TinyAgent}", "Tool RAG and small-model function calling at the edge."),
           ("[[S329Z:4]]", "From REST APIs to function calling to MCP, measured with BFCL and $\\tau$-bench (slides + video)."),
           ("[[UMICH:7]]", "A Chat Completions request on the wire: messages, streaming and tool calls (slides with speaker notes).")],
@@ -429,7 +438,7 @@ dict(key="MCP", num=4, title="MCP and Agent Interoperability", tags=["TOOL"], mc
 objectives=["Describe MCP hosts, clients and servers, its primitives and transports, and what changed in the 2026-07-28 revision.",
             "Build and test an MCP server with authentication.",
             "Know when to switch from direct tool calls to code execution against MCP, and what A2A adds."],
-concepts=r"""The \textbf{Model Context Protocol} standardizes how tools and context reach an agent: write one server, use it in any host. Read the \hyperref[sup-mcp]{MCP supplement} first, because \textbf{the 2026-07-28 revision made the protocol stateless}, and lectures from before mid-2026 teach the older handshake.
+concepts=r"""The \textbf{Model Context Protocol} standardizes how tools and context reach an agent: write one server, use it in any host. Read the \hyperref[sup-mcp]{MCP supplement} first, because \textbf{the 2026-07-28 revision made the protocol stateless}: each request carries its own version and capabilities, and the old initialize handshake is no longer required. Material that teaches the handshake describes the older protocol, whatever its date; Stanford CS329Z's October 2026 lecture still assigns the 2025-06-18 specification.
 \begin{itemize}
 \item \textbf{Primitives:} tools, resources and prompts on the server side, and elicitation on the client side. Transports are stdio (local) and Streamable HTTP (remote, OAuth).
 \item \textbf{Server craft:} typed, composable tools; dry-run modes for write tools; \texttt{readOnlyHint}; structured errors; rate-limit handling; protocol-level tests (Stanford '26 week~2).
@@ -439,7 +448,6 @@ concepts=r"""The \textbf{Model Context Protocol} standardizes how tools and cont
 \end{itemize}""",
 sequence=[("Supplement: \\hyperref[sup-mcp]{MCP docs}", "Architecture, primitives and the 2026-07-28 changes."),
           ("[[STAN26:4]]", "Full introduction to MCP and tool calling (theory, setup, advanced tool design)."),
-          ("[[STAN25:4]]", "Building a custom MCP server (slides + completed exercise)."),
           ("[[JHU:8]] and [[JHU:9]]", "Two MCP lectures in a PL/synthesis context (slides)."),
           ("[[UVA:12]]", "MCP clients for AI2 Asta tools, then A2A agents, a registry and ngrok."),
           ("Supplement: \\hyperref[sup-codeexec]{Code execution with MCP}", "Then [[CU:24]] for the empirical study."),
@@ -448,7 +456,7 @@ readings=["MCP specification and \\href{https://modelcontextprotocol.io/docs/202
           "Anthropic, \\href{https://www.anthropic.com/engineering/code-execution-with-mcp}{\\emph{Code execution with MCP}} (2025)",
           "Felendler et al., \\href{https://arxiv.org/abs/2602.15945}{\\emph{From Tool Orchestration to Code Execution: MCP Design Choices}} (2026)",
           "\\href{https://arxiv.org/abs/2503.23278}{\\emph{MCP Landscape \\& Security}} (arXiv 2503.23278)"],
-handson=["[[A:STAN26:Week 2]]", "[[A:STAN25:Week 3]]", "[[A:UVA:Topic 7]]", "[[A:MANN:Exercise: Agent Programming]]",
+handson=["[[A:STAN26:Week 2]]", "[[A:UVA:Topic 7]]", "[[A:MANN:Exercise: Agent Programming]]",
          "Supplement: \\hyperref[sup-barkley]{Barkley local agent demos}. Start with \\texttt{EmeritusMCP}: add a second tool to the server and watch the agent discover it.", "[[A:UMICH:Lab04]]"]),
 
 dict(key="MEM", num=5, title="Memory, Retrieval and Context Engineering", tags=["MEM"], mcp=None,
@@ -519,7 +527,7 @@ concepts=r"""Multiple agents can parallelize work, isolate context (sub-agents w
 sequence=[("[[NEU:12]]--[[NEU:14|short]]", "Three sessions: failure modes and handoffs, role-based MAS, the LangGraph runtime and agent swarms."),
           ("[[CMU:18]]", "Multi-agent interaction (guest lecture)."),
           ("[[UW:19]] and [[UW:20]]", "Generative Agents/CAMEL, then AutoGen and the scaling science of agent systems."),
-          ("[[CU:14]] and [[CU:15]]", "AutoGen/MetaGPT, then debate and Agentless."),
+          ("[[CUF26:13]] and [[CUF26:14]]", "AutoGen/MetaGPT, then debate and Agentless."),
           ("[[UCHI:3]]", "Prompted multi-agent social simulation (notebook with AutoGen and Concordia)."),
           ("Supplements: \\hyperref[sup-barkley]{Barkley local agent demos}, \\hyperref[sup-cadsmith]{CADSmith}", "One subagent with its own context and a briefing; then a five-role pipeline checked by a geometry kernel."),
           ("[[S329Z:8]]", "Multi-agent systems, including the A2A protocol."),
@@ -545,7 +553,7 @@ concepts=r"""Coding suits agents well, because the environment provides dense, v
 sequence=[("[[CMU:6]]", "Agents for coding and software development (slides + video)."),
           ("[[STAN26:1]] and [[STAN26:2]]", "Build a mini Claude Code, then a deep dive into production system prompts."),
           ("[[UW:5]] and [[UW:6]]", "SWE-bench, SWE-agent, OpenHands, BaxBench."),
-          ("[[CU:13]]", "SWE-agent and AutoCodeRover (agent--computer interfaces, repository repair)."),
+          ("[[CUF26:12]]", "SWE-agent and AutoCodeRover (agent--computer interfaces, repository repair)."),
           ("[[JHU:7]] and [[JHU:10]]", "Iterative refinement and agentic frameworks for code (slides)."),
           ("[[HARV:2]] and [[HARV:4]]", "How Claude Code works, then the design space of search, edit and shell tools and of context management (slides)."),
           ("[[HARV:16]]", "What students' agents actually did: why the agent reached for Bash over its native tools, and ten pitfalls of working with a coding agent (slides)."),
@@ -585,7 +593,7 @@ concepts=r"""Evaluation separates agent engineering from demo-building.
 \item \textbf{Verifiers.} Deterministic tests where possible (SWE-bench, Harbor tasks with reference solutions and \emph{mutants} in CMU A2). LLM-as-judge where not, \emph{validated against human labels} (CMU A2 scores judges by MCC). Outcome checks ignore the steps, so an agent can pass by gaming the checker, for example by adding many items to a shopping cart; also check that it respected the task's constraints (Koh, CMU lecture~7). Keep answers out of reach: lecturers report agents reading Git history left in a coding benchmark, writing code to fit tests they could see or editing the tests, and retrieving benchmark answers from the web (Neubig, CMU lecture~11; Diyi Yang, Stanford 329Z lecture~1; Asai, CMU lecture~10).
 \item \textbf{Statistics and cost.} Agents are stochastic: report results over repeated runs (JHU A2) and say which statistic you mean: pass@k asks whether any of $k$ attempts succeeds, while pass$^k$, used with $\tau$-bench, asks whether all $k$ do (Neubig, CMU lecture~6; Diyi Yang, Stanford 329Z lecture~4; Bavor, Berkeley '25 lecture~10). Add confidence intervals and dollars per task. \emph{AI Agents That Matter} criticizes leaderboards that ignore cost and overfitting.
 \item \textbf{Error analysis.} A failure taxonomy (Buffalo Lab~4; CMU A2's four error families) turns logs into engineering decisions.
-\item \textbf{Benchmarks:} SWE-bench, $\tau$-bench, AgentBench, WebArena, AgentDojo (security), BrowseComp and DeepResearch Bench (research agents), and METR's time-horizon measurements.
+\item \textbf{Benchmarks:} SWE-bench (OpenAI stopped reporting SWE-bench Verified scores, citing contamination and, in its audit of hard problems, tests that rejected correct fixes; it recommends SWE-bench Pro: \href{https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/}{OpenAI, February 2026}), $\tau$-bench, AgentBench, WebArena, AgentDojo (security), BrowseComp and DeepResearch Bench (research agents), and METR's time-horizon measurements.
 \end{itemize}""",
 sequence=[("[[A:CMU:A2]]", "The single best exercise here: author tasks, label runs, build and score a judge."),
           ("[[NEU:18]]", "SWE-bench, $\\tau$-bench, LLM-as-a-judge, LangSmith evaluation."),
@@ -718,25 +726,25 @@ TRACKS = [
  dict(name="Track C: Agent Researcher / Trainer",
       who="You want to train agentic models and do research-grade evaluation.",
       path=["FND", "ARCH", "TOOL", "MEM", "RSN", "EVAL", "TRAIN", "MULTI", "SAFE", "APP"],
-      spine=r"CMU 11-768 end to end (all three assignments), with UW CS 839 and CU Boulder reading lists; Stanford CS329A for test-time compute and self-improvement, and the two Berkeley series for current research talks.",
+      spine=r"CMU 11-768 end to end (all three assignments), with UW CS 839 and CU Boulder reading lists, and the Berkeley Fall 2025 series for current research talks.",
       capstone=r"The CMU pipeline: [[A:CMU:A1]] $\rightarrow$ [[A:CMU:A2]] $\rightarrow$ [[A:CMU:A3]], then a research question framed as Northeastern requires (mechanism $\rightarrow$ manipulation $\rightarrow$ measured behavior)."),
 ]
 
 PLAN = [  # week, modules, watch/read, build
- ("1", "SETUP, FND", "[[NEU:2|short]], [[NEU:3|short]], [[STAN25:2|short]]", "[[A:UVA:Topic 1]]; [[A:STAN25:Week 1]]"),
+ ("1", "SETUP, FND", "[[NEU:2|short]], [[NEU:3|short]], [[MANN:3|short]]", "[[A:UVA:Topic 1]]; [[A:STAN25:Week 1]]"),
  ("2", "ARCH", "[[CMU:1|short]], [[STAN26:1|short]], [[UW:2|short]]", "Raw ReAct loop from scratch (start [[A:UW:Build a Coding Agent]])"),
  ("3", "TOOL", "[[CMU:2|short]], [[UVA:5|short]], [[UVA:7|short]]", "[[A:UVA:Topic 3]]; [[A:UB:Lab 1]]"),
  ("4", "MCP", "MCP docs, [[STAN26:4|short]], [[JHU:8|short]]--[[JHU:9|short]]", "[[A:STAN26:Week 2]]"),
  ("5", "MEM (context)", "[[CMU:3|short]], [[CMU:4|short]], [[NEU:7|short]]", "Add compaction and skills to your agent ([[A:STAN26:Week 3]])"),
  ("6", "MEM (RAG)", "[[NEU:8|short]], [[NEU:9|short]], [[UVA:9|short]]", "[[A:UVA:Topic 5]]; [[A:UB:Lab 2]]"),
  ("7", "ARCH (graphs)", "[[NEU:6|short]], [[UVA:3|short]], [[CMU:15|short]]", "[[A:UB:Lab 3]]; [[A:NEU:DADA1]]"),
- ("8", "RSN", "[[CMU:5|short]], [[NEU:10|short]], [[S329A:2|short]]; before A1: [[JHU:2|short]]--[[JHU:4|short]]", "[[A:JHU:A1]]"),
+ ("8", "RSN", "[[CMU:5|short]], [[NEU:10|short]]; before A1: [[JHU:2|short]]--[[JHU:4|short]]", "[[A:JHU:A1]]"),
  ("9", "CODE", "[[CMU:6|short]], [[STAN26:2|short]], [[UW:5|short]]--[[UW:6|short]]", "[[A:CMU:A1]] or [[A:JHU:A3]]"),
- ("10", "EVAL", "[[NEU:18|short]], [[UB:9|short]], [[S329T:7|short]], [[BRKAG:5|short]]", "[[A:CMU:A2]] or [[A:JHU:A2]] (pick one; each fills the week. Do the other later as a multi-week project)"),
+ ("10", "EVAL", "[[NEU:18|short]], [[UB:9|short]], [[BRKAG:5|short]]", "[[A:CMU:A2]] or [[A:JHU:A2]] (pick one; each fills the week. Do the other later as a multi-week project)"),
  ("11", "MULTI", "[[NEU:12|short]]--[[NEU:14|short]], [[UW:20|short]]", "[[A:UVA:Topic 7]] (A2A)"),
  ("12", "WEB", "[[CMU:7|short]], [[UVA:10|short]]", "[[A:UVA:Topic 6]]"),
  ("13", "TRAIN (SFT)", "[[CMU:8|short]], [[UVA:13|short]], TinyAgent", "[[A:UVA:Topic 8]]"),
- ("14", "TRAIN (RL)", "[[CMU:9|short]], [[CMU:11|short]], [[CMU:12|short]], [[S329A:6|short]]", "[[A:CMU:A3]]"),
+ ("14", "TRAIN (RL)", "[[CMU:9|short]], [[CMU:11|short]], [[CMU:12|short]]", "[[A:CMU:A3]]"),
  ("15", "SAFE", "[[CMU:13|short]], [[UW:11|short]]--[[UW:12|short]], [[UB:10|short]], [[BRKAG:13|short]]", "[[A:UB:Lab 5]]"),
  ("16", "DEPLOY, APP", "[[NEU:19|short]], [[STAN26:15|short]], [[CMU:10|short]]", "Capstone ([[A:UB:Final Team Project]])"),
 ]
