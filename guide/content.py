@@ -138,7 +138,7 @@ The repository is MIT-licensed."""),
 The assignments are the main attraction: an enumerative synthesizer with an LLM step (A1), a rigorous pass@k evaluation of coding LLMs across three languages and four prompting strategies (A2), and a tool-calling web-app agent with secure file tools that builds a chat room, a Tetris variant and a creative app (A3).
 The second half covers formal verification, security, HPC, neurosymbolic programming and six student-led paper sessions in which two students defend and attack each paper.
 The course's readings page is organised by topic, not by lecture, so the readings in its lecture table are topical matches rather than assigned readings."""),
-    dict(code="CU", short="CU Boulder", file="colorado-csci7000.md", kind="std",
+    dict(code="CU", short="CU Boulder Spring", file="colorado-csci7000.md", kind="std",
          title="CSCI 7000-005 Building AI Agents", inst="University of Colorado Boulder", term="Spring 2026",
          people="Danny Dig", url="https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/index.html",
          level="Graduate seminar; competent SE assumed", archetype="Research seminar (agentic software engineering)",
@@ -206,6 +206,53 @@ After LLM background, prompting and RAG, it introduces its main evaluation idea,
 Guest talks cover systematic agent evaluation and refining LLM judges, MCP and writing tool descriptions, data curation and RL for agents, GEPA, and agent security.
 The one homework traces a LangGraph multi-agent research system in TruLens, has you label its failure modes by hand, and compares your labels with an LLM judge's.
 The starter branch linked from the handout no longer exists; an updated version of the notebook is on the TruLens main branch."""),
+    dict(code="COLUM", short="Columbia", file="columbia-w4995-designing-agents.md", kind="std",
+         title="COMS W4995-015 Designing LLM Agents", inst="Columbia University", term="Fall 2026",
+         people="Shreya Havaldar", url="https://designing-agents.github.io/",
+         level="Python proficiency; no prior ML assumed", archetype="Builder course (model foundations, then the agent around them)",
+         slides="9 PDF decks", video="none", codepub="Exercise and HW starter links (not inspected; licence not verified)",
+         best="Programmers without an ML background: decoding, prompting and retrieval first, then harness, tools, MCP, safety and evals, ending in a scoped tool-using agent.",
+         overview=r"""Builds the model foundations before the system around them, in three blocks: interacting with LLMs, building an agent, and applications.
+The decks cover decoding, prompting, reasoning and memory, post-training and retrieval, the agentic harness (state versus context, routing, workflow graphs, planning), tool calling and MCP, AI safety, and evaluation (outcome, trajectory and tool metrics, capability versus regression tests, benchmark limits).
+The homeworks go from a text-classification pipeline to a conversational agent. The final project is a scoped agent with external data, retrieval, at least three tools, an explicit workflow and stopping rule, exception handling, a threat model and an evaluation."""),
+    dict(code="CMU880", short="CMU 24-880", file="cmu-24880.md", kind="std",
+         title="24-880 AI Agents for Engineers", inst="Carnegie Mellon University", term="Spring 2026",
+         people="Amir Barati Farimani", url="https://cmuagents.github.io/",
+         level="Graduate and advanced undergraduate engineering; suggested preparation: AI/ML coursework or equivalent experience, and Python", archetype="Applied course (agents for engineering)",
+         slides="3 Google Slides decks linked (not readable)", video="none", codepub="11 homework ZIPs linked (contents not verified)",
+         best="Agents applied to engineering work: additive manufacturing, CAD, process control, simulation, materials discovery, robotics and document processing.",
+         overview=r"""CMU Mechanical Engineering's course, separate from 11-768.
+It starts with language-model foundations (transformers, tokenization, pretraining and fine-tuning, prompting) and agent building blocks (ReAct, frameworks, MCP, retrieval, tools, memory), then applies them to engineering: AMGPT for additive manufacturing, CAD, manufacturing process control, coding and simulation assistants, alloy and materials discovery, CFD and FEA, robotics and large-scale document processing, with a session on safety and guardrails.
+The project develops an agent for a proposed task, preferably in engineering, with a stated problem, implementation, data and a qualitative and quantitative evaluation.
+The topics of the decks and homeworks come from their titles. A Spring 2027 offering is listed on a third-party course site."""),
+    dict(code="CUF26", short="CU Boulder Fall", file="colorado-csci7000-f26.md", kind="std",
+         title="CSCI 7000-009 Building AI Agents", inst="University of Colorado Boulder", term="Fall 2026",
+         people="Danny Dig", url="https://danny.cs.colorado.edu/courses/csci7000-009_F26/index.html",
+         level="Graduate seminar; competent SE assumed", archetype="Research seminar (agentic software engineering)",
+         slides="2 instructor decks", video="none", codepub="none",
+         best="The Fall reading list: operational safety, plan following, MCP failures, recursive harnesses, benchmark limits and developer--agent misalignment.",
+         overview=r"""The Fall 2026 run of the Spring seminar (CU Boulder Spring above): the same classic readings (ReAct, Reflexion, Toolformer, Gorilla, SWE-agent, AutoCodeRover, AutoGen, MetaGPT, debate, Agentless), a LangGraph and OpenHands session and a four-milestone research project.
+The later readings change: in place of Spring's refactoring, skills, memory and configuration papers, Fall reads on coding-agent operational safety and plan adherence, MCP failures, scientific knowledge synthesis, recursive harnesses, coding-benchmark limitations, self-play training and misalignment between developers and agents in real sessions.
+The closing deck is the lecturer's own synthesis (harnesses versus weights, collaboration, evaluation and supervision)."""),
+    dict(code="GSU", short="Georgia State", file="georgia-state-cis4394.md", kind="std",
+         title="CIS 4394 Agentic AI", inst="Georgia State University", term="Fall 2026",
+         people="Xinyu Fu", url="https://xinyufu.org/cis4394-agentic-ai/",
+         level="Not stated; code and no-code paths", archetype="Builder course (business applications, local models)",
+         slides="Week 1 PPTX and Week 2 bundle linked (not read)", video="linked tutorials", codepub="11 interactive weekly lesson sites, lab instructions and starter downloads; code archives and repository not inspected",
+         best="Hands-on labs on local Ollama models: tool calling with human approval, local RAG, repeated-run evaluation, injection defences and trace-based failure diagnosis.",
+         overview=r"""Connects agent architecture to business use. It separates model-chosen actions from fixed workflows, takes coding-agent harnesses (Codex, Claude Code) apart, and then builds tool-using agents with explicit stopping rules and human approval.
+Later weeks add retrieval with citations, evaluation over repeated runs (pass$^k$), chat interfaces and routing between agents, MCP and A2A, a security review against prompt injection, and an agentic-commerce lab on observability and idempotent purchases.
+The labs use plain Python with local Ollama models, with LangGraph and hosted or no-code alternatives. The capstone runs from a proposal to a working agent, then a deployment with evaluation, then a finished system with a security review."""),
+    dict(code="LEID", short="Leiden", file="leiden-4343allmo.md", kind="std",
+         title="4343ALLMO Agentic Large Language Models", inst="Leiden University (LIACS)", term="Fall 2026",
+         people="Max van Duijn, Michiel van der Meer, Aske Plaat, Niki van Stein", url="https://agenticllms.liacs.nl/",
+         level="Master's; ML, deep learning, RL and NLP foundations", archetype="Textbook course + four case studies",
+         slides="none located", video="none", codepub="Public textbook (arXiv, CC0); Case Study 4 repository (licence not verified)",
+         best="A textbook-backed path from LLM foundations through reasoning, tools and multi-agent behaviour, with four case studies.",
+         overview=r"""The course and its seven-part public textbook develop three themes, reasoning, acting and interacting, with the harness that supplies state, memory and the tool loop around the model.
+The weekly topics run from language modelling through reasoning and agents, tools, retrieval and assistants, to behaviour and cognition in multi-agent settings, ending with evaluation and outlook.
+The four case studies are the hands-on part: train a small LLM from scratch, extend a game-playing agent (BALROG) with planning and reflection, build a multi-agent diagnosis framework (a non-clinical, MCP-inspired simulation), and simulate societies with LLM agents.
+No slides or recordings were found; the schedule's own outline is recorded."""),
 ]
 
 # ---------------------------------------------------------------------------
