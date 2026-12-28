@@ -75,7 +75,7 @@ The schedule runs from foundations and LLM internals through RAG, tool use and M
 The first homework builds a harness with no framework (tools, a terminal sandbox, compaction, memory, human approval, guardrails, simulated-user evaluation). The second authors and validates a benchmark task in the Harbor framework and reviews classmates' tasks.
 Public slides: lectures 1--13, 15 and 17--19. Public recordings: lectures 1--19."""),
     dict(code="NEU", short="Northeastern", file="northeastern-agentic-ai.md", kind="std",
-         title="Agentic AI", inst="Northeastern University (Khoury)", term="Fall 2026 (in progress)",
+         title="Agentic AI", inst="Northeastern University (Khoury)", term="Fall 2026",
          people="Caglar Yildirim", url="https://agenticllms.github.io/",
          level="Gentle on-ramp (Python primer provided)", archetype="Builder (LangChain/LangGraph stack)",
          slides="3 HTML decks", video="none", codepub="Notebooks listed through W14b, DADA1--DADA4",
@@ -84,8 +84,8 @@ Public slides: lectures 1--13, 15 and 17--19. Public recordings: lectures 1--19.
 One running example, the ``Husky Tech'' customer-support agent, grows week by week: a notebook prototype, then a project skeleton, then a Hugging Face Spaces deployment, a LangGraph rewrite, RAG, a self-grading retrieval loop, and then a plan-search-review-replan loop and agentic RAG behind its policy-search tool.
 Later sessions cover planning, agentic RAG, three multi-agent sessions (ending with handoffs and agent swarms), two on deep agents (a long-running harness built by hand and then with the \texttt{deepagents} library, then file backends, permissions and sandboxes), and evaluation. For W10b the schedule lists DSPy and cost controls; the published class compares two prompts on 16 tasks, with five runs per prompt.
 The third take-home (DADA3) builds a bug-fixing team for a GitHub repository (triage, then a fixer and a sandboxed verifier per bug, in parallel) and compares it with a single deep agent on hidden tests. The second (DADA2) is an ablation study of agentic RAG over SEC filings: retrieval strategies measured one at a time with recall@k and MRR, then a routed agent with failure diagnosis compared against a baseline agent on accuracy, calls and time.
-The last teaching sessions add human approval (inside a tool, as a review node, then per tool call with Discord escalation) and guardrails with sandboxed code execution. The fourth take-home (DADA4) builds a cloud-security agent that needs human approval for actions, replies and memory writes, and compares runs with and without memory.
-The schedule, session descriptions and DADA4 specification were checked on December~17; the later notebooks were not opened one by one. The published schedule runs through December~18. Which notebooks belong to which session is inferred: Tuesday notebooks may run one session ahead of or behind the lecture topic."""),
+The last teaching sessions add human approval (inside a tool, as a review node, then per tool call with Discord escalation) and guardrails with sandboxed code execution. The approval notebooks show why the check moves out of the tool: in a scripted example with two refunds in one message, resuming after the supervisor rejected the \$419 refund ran the whole tools step again and issued the \$45 refund a second time. The fourth take-home (DADA4) builds a cloud-security agent that needs human approval for actions, replies and memory writes, and compares runs with and without memory.
+Which notebooks belong to which session is inferred: Tuesday notebooks may run one session ahead of or behind the lecture topic."""),
     dict(code="HARV", short="Harvard", file="harvard-cs2680.md", kind="std",
          title="CS 2680 Modern AI Systems: Agents and System Optimizations", inst="Harvard University (SEAS, MaDSys)",
          term="Fall 2026",
@@ -133,14 +133,14 @@ It runs from CoT, ReAct, Toolformer and ToT to coding agents, deep research, age
 The buy-in assignment, a CLI coding agent built on raw API calls with no agent frameworks, is one of the best single exercises in the collection.
 The repository is MIT-licensed."""),
     dict(code="JHU", short="JHU", file="jhu-machine-programming.md", kind="std",
-         title="EN.601.727 Machine Programming", inst="Johns Hopkins University", term="Fall 2026 (in progress)",
+         title="EN.601.727 Machine Programming", inst="Johns Hopkins University", term="Fall 2026",
          people="Ziyang Li", url="https://machine-programming.github.io/",
          level="Graduate (PL + ML)", archetype="Program synthesis to coding agents",
          slides="L1--21, two supplements", video="none", codepub="A1--A3 public",
          best="Ties classic program synthesis to LLM coding agents, with two MCP lectures and a strong web-app agent assignment.",
          overview=r"""Treats code generation from both the symbolic side (enumerative search, types, specifications) and the LLM side (decoding, prompting, iterative refinement, agentic frameworks, MCP, pre- and post-training of code models).
 The assignments are the main attraction: an enumerative synthesizer with an LLM step (A1), a rigorous pass@k evaluation of coding LLMs across three languages and four prompting strategies (A2), and a tool-calling web-app agent with secure file tools that builds a chat room, a Tetris variant and a creative app (A3).
-The second half covers formal verification, security, HPC, neurosymbolic programming and six student-led paper sessions in which two students defend and attack each paper.
+The second half covers formal verification, security, HPC, programs that produce visuals, neurosymbolic programming and six student-led paper sessions in which two students defend and attack each paper.
 The course's readings page is organised by topic, not by lecture, so the readings in its lecture table are topical matches rather than assigned readings."""),
     dict(code="CU", short="CU Boulder Spring", file="colorado-csci7000.md", kind="std",
          status=r"""Superseded by CU Boulder Fall, the Fall 2026 run (checked December 22, 2026). Kept for readings the fall run dropped: MM-Assist, MANTRA, MemSkill and the MCP design study.""",
